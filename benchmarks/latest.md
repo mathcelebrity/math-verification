@@ -1,52 +1,52 @@
 # Speed benchmark report
 
-**✅ Complete** · median 19,698 µs · 95th percentile 22,500 µs · 137 of 137 problems measured · finished 2026-12-27T07:21:58Z
+**✅ Complete** · median 20,958 µs · 95th percentile 25,266 µs · 137 of 137 problems measured · finished 2026-12-27T12:55:43Z
 
 | | |
 |---|---|
-| Release tested | site-2026-12-27-5 |
+| Release tested | site-2026-12-27-6 |
 | Test list | 2026.12-7 |
 | Timing profile | `e18cb1faba42` |
 | How | 3 warm-up runs (not counted), then 10 measured runs of each problem, one at a time, warm cache |
-| Run | `1b8243db-5f2c-4353-99a2-e8c952beda15` |
+| Run | `9c3f4acf-6808-44fd-b4dc-8c268ec509ac` |
 
 ## Times in microseconds (lower is better)
 
 | Minimum | Median | Mean | 95th percentile | 99th percentile | Maximum |
 |---|---|---|---|---|---|
-| 16,371 | 19,698 | 20,138 | 22,500 | 32,478 | 56,152 |
+| 16,004 | 20,958 | 21,385 | 25,266 | 34,088 | 43,356 |
 
 Each problem counts with the median of its measured runs. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
 
 ## Change from the earlier benchmark
 
-N/A: there is no earlier benchmark with the same profile and the same test list.
+Same 137 problems: mean 20,138 µs before, 21,385 µs now, 6.2% slower.
 
 ## By subject
 
 | Subject | Problems | Median µs | 95th percentile µs |
 |---|---|---|---|
-| Miscellaneous | 1 | 20,452 | 20,452 |
-| Pre-algebra | 17 | 20,332 | 22,476 |
-| Algebra | 14 | 20,250 | 22,043 |
-| Geometry | 17 | 20,098 | 23,662 |
-| Statistics | 10 | 19,930 | 56,152 |
-| Chemistry | 1 | 19,646 | 19,646 |
-| Other | 8 | 19,602 | 21,002 |
-| Pre-calculus | 5 | 19,553 | 20,354 |
-| Conversions | 9 | 19,485 | 21,246 |
-| Gaming | 2 | 19,476 | 20,224 |
-| Finance | 3 | 19,447 | 19,700 |
-| Basic math | 18 | 19,390 | 28,768 |
-| Word problems | 6 | 19,260 | 21,672 |
-| Linear algebra | 2 | 19,250 | 19,613 |
-| Physics | 3 | 19,066 | 19,766 |
-| Discrete math | 11 | 18,792 | 21,776 |
-| Biology | 1 | 18,782 | 18,782 |
-| Calculus | 1 | 18,588 | 18,588 |
-| Trigonometry | 5 | 18,194 | 21,549 |
-| Set theory | 2 | 18,158 | 21,013 |
-| Economics | 1 | 16,490 | 16,490 |
+| Linear algebra | 2 | 25,489 | 34,088 |
+| Chemistry | 1 | 23,896 | 23,896 |
+| Discrete math | 11 | 21,824 | 24,262 |
+| Statistics | 10 | 21,502 | 43,356 |
+| Trigonometry | 5 | 21,104 | 24,484 |
+| Basic math | 18 | 21,094 | 25,541 |
+| Algebra | 14 | 21,059 | 25,222 |
+| Set theory | 2 | 20,994 | 21,596 |
+| Conversions | 9 | 20,958 | 23,036 |
+| Geometry | 17 | 20,866 | 23,648 |
+| Word problems | 6 | 20,836 | 23,526 |
+| Economics | 1 | 20,742 | 20,742 |
+| Biology | 1 | 20,484 | 20,484 |
+| Physics | 3 | 20,440 | 21,974 |
+| Pre-calculus | 5 | 20,338 | 23,035 |
+| Calculus | 1 | 20,192 | 20,192 |
+| Gaming | 2 | 20,120 | 23,734 |
+| Pre-algebra | 17 | 20,084 | 23,272 |
+| Other | 8 | 20,064 | 23,128 |
+| Finance | 3 | 19,696 | 20,448 |
+| Miscellaneous | 1 | 18,867 | 18,867 |
 
 ## Limits
 

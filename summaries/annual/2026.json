@@ -1,14 +1,14 @@
 {
  "period": "2026",
  "state": "open",
- "full_runs": 7,
- "passed_runs": 6,
- "not_passed_runs": 1,
- "planned_checks": 49557,
- "passed_checks": 49548,
+ "full_runs": 9,
+ "passed_runs": 7,
+ "not_passed_runs": 2,
+ "planned_checks": 64669,
+ "passed_checks": 63664,
  "calculators_answer_checked_first": 137,
  "calculators_answer_checked_last": 359,
- "benchmarks": 6,
+ "benchmarks": 7,
  "runs": [
   "e98f9577-2178-4ce8-b92b-c7d6d6bc3dc5",
   "0de86647-a962-43c1-83c0-5744b79fda97",
@@ -16,7 +16,9 @@
   "66d51bb2-c7f0-4f40-95ce-a01445f23062",
   "fea79790-5f4a-4074-b670-13c0eabf17c8",
   "79a3f7b1-c14f-470e-8ef5-932216d68e69",
-  "a118d8a2-d5b8-4717-b839-cc1801fe9726"
+  "a118d8a2-d5b8-4717-b839-cc1801fe9726",
+  "8a7e1aec-6677-424b-a136-478b9af42720",
+  "73ec8139-587a-43aa-a014-4d67e3931183"
  ],
  "benchmark_runs": [
   "6f34a7c6-54d7-44f4-8f29-449cde024b02",
@@ -24,6 +26,7 @@
   "a6cde607-063a-4c3a-8978-e31b239c27d3",
   "d4885a1a-aa43-4fde-9465-ce5eb06b16f1",
   "cbe7171c-bb72-408d-9a8d-2365a6ac5751",
-  "1b8243db-5f2c-4353-99a2-e8c952beda15"
+  "1b8243db-5f2c-4353-99a2-e8c952beda15",
+  "9c3f4acf-6808-44fd-b4dc-8c268ec509ac"
  ]
 }
