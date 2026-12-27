@@ -39,3 +39,11 @@ Median **23,094 µs**, 95th percentile **33,404 µs**, 137 problems, 2026-12-27T
 [Regression data (CSV)](data/regression-history.csv) · [Benchmark data (CSV)](data/benchmark-history.csv) · [Coverage (CSV)](data/calculator-coverage.csv) · [Example problems (JSON)](sample-tests/examples.json) · [Reports](reports/) · [Benchmarks](benchmarks/history/) · [Monthly and annual summaries](summaries/)
 
 For programs: [`latest-results.json`](latest-results.json) and [`benchmarks/latest.json`](benchmarks/latest.json), with their [schemas](schemas/).
+
+## How to cite
+
+Use the details in [CITATION.cff](CITATION.cff), and add the one report that you used. The latest results change with every test, so link to a dated report at a fixed commit:
+
+> MathCelebrity. *Mathematical Verification and Performance Benchmark Data*. Report RUN_ID, DATE, test list LIST, release RELEASE. https://github.com/mathcelebrity/math-verification/blob/COMMIT/reports/…
+
+The run ID, date, test list and release are at the top of each report. To get the address with the commit, open the report on GitHub and press the `y` key. The results on our site: [mathcelebrity.com/verification.php](https://www.mathcelebrity.com/verification.php).

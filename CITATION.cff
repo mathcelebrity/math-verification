@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these verification or benchmark data, please cite this repository and the dated report that you used."
+title: "MathCelebrity Mathematical Verification and Performance Benchmark Data"
+type: dataset
+authors:
+  - name: "MathCelebrity"
+url: "https://www.mathcelebrity.com/verification.php"
+repository: "https://github.com/mathcelebrity/math-verification"
+abstract: "Published first-party mathematical regression results, coverage summaries, methodology and performance measurements. They are not an independent certification."
+keywords:
+  - mathematical-verification
+  - regression-testing
+  - performance-benchmarks
+  - reproducibility
+  - mathematics
