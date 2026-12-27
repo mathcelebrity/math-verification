@@ -1,47 +1,47 @@
 {
  "schema_version": 1,
  "report_type": "regression",
- "run_id": "5cc24bd5-3dc9-4216-9d99-ab2ee50f7211",
- "release_id": "site-2026-12-27-15",
- "suite_version": "2026.12-17",
- "suite_manifest_sha256": "30e1360b2de5cc0c59d0b3460e2fd98344b7304afa2d967b448b592e2905018a",
+ "run_id": "1061731a-a1dc-4a49-841c-96f85d1cd1e5",
+ "release_id": "site-2026-12-27-17",
+ "suite_version": "2026.12-19",
+ "suite_manifest_sha256": "175a3b0f8d48e2b98cc8281ccd74694a407367177709c63e617d5243c578b5e1",
  "suite_approval": "approved",
  "scope": "full",
  "environment": "local copy of the released code",
  "status": "passed",
- "started_at": "2026-12-27T20:40:30Z",
- "finished_at": "2026-12-27T20:44:40Z",
+ "started_at": "2026-12-27T22:43:35Z",
+ "finished_at": "2026-12-27T22:48:31Z",
  "counts": {
-  "planned": 8578,
+  "planned": 8892,
   "errors": 0,
   "failed": 0,
   "missing": 0,
-  "passed": 8578,
+  "passed": 8892,
   "skipped": 0
  },
  "problems": {
-  "answer_checked": 7442,
-  "unchanged_only": 1136,
-  "answer_checked_in_8_largest_calculators": 4763
+  "answer_checked": 7757,
+  "unchanged_only": 1135,
+  "answer_checked_in_8_largest_calculators": 4765
  },
  "assertions": {
   "recognition": {
-   "required": 6620,
-   "passed": 6620,
+   "required": 6624,
+   "passed": 6624,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 1958
+   "not_applicable": 2268
   },
   "calculator": {
-   "required": 8578,
-   "passed": 8578,
+   "required": 8892,
+   "passed": 8892,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
   },
   "landing_url": {
-   "required": 8578,
-   "passed": 8578,
+   "required": 8892,
+   "passed": 8892,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
@@ -51,28 +51,28 @@
    "passed": 5887,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 2691
+   "not_applicable": 3005
   },
   "answer": {
-   "required": 7442,
-   "passed": 7442,
+   "required": 7757,
+   "passed": 7757,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 1136
+   "not_applicable": 1135
   },
   "unchanged": {
-   "required": 1136,
-   "passed": 1136,
+   "required": 1135,
+   "passed": 1135,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 7442
+   "not_applicable": 7757
   },
   "steps": {
    "required": 0,
    "passed": 0,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 8578
+   "not_applicable": 8892
   }
  },
  "coverage": {
@@ -83,8 +83,8 @@
   },
   "patterns": {
    "active": 1257,
-   "tested": 409,
-   "all_passed": 409
+   "tested": 408,
+   "all_passed": 408
   },
   "by_subject": {
    "basic": {
@@ -92,7 +92,7 @@
     "active_calculators": 86,
     "answer_checked_calculators": 81,
     "any_test_calculators": 83,
-    "answer_checked_problems": 155,
+    "answer_checked_problems": 226,
     "unchanged_problems": 171,
     "not_passed": 0
    },
@@ -101,7 +101,7 @@
     "active_calculators": 75,
     "answer_checked_calculators": 71,
     "any_test_calculators": 71,
-    "answer_checked_problems": 206,
+    "answer_checked_problems": 245,
     "unchanged_problems": 47,
     "not_passed": 0
    },
@@ -119,7 +119,7 @@
     "active_calculators": 62,
     "answer_checked_calculators": 58,
     "any_test_calculators": 59,
-    "answer_checked_problems": 194,
+    "answer_checked_problems": 197,
     "unchanged_problems": 41,
     "not_passed": 0
    },
@@ -128,7 +128,7 @@
     "active_calculators": 55,
     "answer_checked_calculators": 47,
     "any_test_calculators": 47,
-    "answer_checked_problems": 964,
+    "answer_checked_problems": 980,
     "unchanged_problems": 163,
     "not_passed": 0
    },
@@ -137,7 +137,7 @@
     "active_calculators": 49,
     "answer_checked_calculators": 47,
     "any_test_calculators": 47,
-    "answer_checked_problems": 140,
+    "answer_checked_problems": 170,
     "unchanged_problems": 77,
     "not_passed": 0
    },
@@ -146,7 +146,7 @@
     "active_calculators": 46,
     "answer_checked_calculators": 43,
     "any_test_calculators": 44,
-    "answer_checked_problems": 153,
+    "answer_checked_problems": 180,
     "unchanged_problems": 103,
     "not_passed": 0
    },
@@ -155,7 +155,7 @@
     "active_calculators": 46,
     "answer_checked_calculators": 41,
     "any_test_calculators": 42,
-    "answer_checked_problems": 1010,
+    "answer_checked_problems": 1028,
     "unchanged_problems": 64,
     "not_passed": 0
    },
@@ -164,7 +164,7 @@
     "active_calculators": 41,
     "answer_checked_calculators": 41,
     "any_test_calculators": 41,
-    "answer_checked_problems": 124,
+    "answer_checked_problems": 137,
     "unchanged_problems": 45,
     "not_passed": 0
    },
@@ -173,7 +173,7 @@
     "active_calculators": 29,
     "answer_checked_calculators": 29,
     "any_test_calculators": 29,
-    "answer_checked_problems": 121,
+    "answer_checked_problems": 133,
     "unchanged_problems": 79,
     "not_passed": 0
    },
@@ -191,7 +191,7 @@
     "active_calculators": 21,
     "answer_checked_calculators": 17,
     "any_test_calculators": 17,
-    "answer_checked_problems": 37,
+    "answer_checked_problems": 59,
     "unchanged_problems": 45,
     "not_passed": 0
    },
@@ -200,7 +200,7 @@
     "active_calculators": 20,
     "answer_checked_calculators": 20,
     "any_test_calculators": 20,
-    "answer_checked_problems": 801,
+    "answer_checked_problems": 819,
     "unchanged_problems": 89,
     "not_passed": 0
    },
@@ -209,7 +209,7 @@
     "active_calculators": 20,
     "answer_checked_calculators": 18,
     "any_test_calculators": 18,
-    "answer_checked_problems": 2304,
+    "answer_checked_problems": 2307,
     "unchanged_problems": 39,
     "not_passed": 0
    },
@@ -218,7 +218,7 @@
     "active_calculators": 17,
     "answer_checked_calculators": 17,
     "any_test_calculators": 17,
-    "answer_checked_problems": 75,
+    "answer_checked_problems": 77,
     "unchanged_problems": 7,
     "not_passed": 0
    },
@@ -227,7 +227,7 @@
     "active_calculators": 16,
     "answer_checked_calculators": 16,
     "any_test_calculators": 16,
-    "answer_checked_problems": 75,
+    "answer_checked_problems": 81,
     "unchanged_problems": 46,
     "not_passed": 0
    },
@@ -245,7 +245,7 @@
     "active_calculators": 12,
     "answer_checked_calculators": 4,
     "any_test_calculators": 5,
-    "answer_checked_problems": 6,
+    "answer_checked_problems": 11,
     "unchanged_problems": 6,
     "not_passed": 0
    },
@@ -254,7 +254,7 @@
     "active_calculators": 10,
     "answer_checked_calculators": 10,
     "any_test_calculators": 10,
-    "answer_checked_problems": 29,
+    "answer_checked_problems": 48,
     "unchanged_problems": 7,
     "not_passed": 0
    },
@@ -264,7 +264,7 @@
     "answer_checked_calculators": 7,
     "any_test_calculators": 7,
     "answer_checked_problems": 24,
-    "unchanged_problems": 26,
+    "unchanged_problems": 25,
     "not_passed": 0
    },
    "language": {
@@ -281,7 +281,7 @@
     "active_calculators": 7,
     "answer_checked_calculators": 5,
     "any_test_calculators": 5,
-    "answer_checked_problems": 7,
+    "answer_checked_problems": 14,
     "unchanged_problems": 0,
     "not_passed": 0
    },
@@ -326,7 +326,7 @@
     "active_calculators": 2,
     "answer_checked_calculators": 2,
     "any_test_calculators": 2,
-    "answer_checked_problems": 3,
+    "answer_checked_problems": 7,
     "unchanged_problems": 0,
     "not_passed": 0
    }
@@ -336,14 +336,14 @@
   "unit": "microseconds",
   "metric": "calculator_page_elapsed_us",
   "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
-  "timed_passing_cases": 8578,
+  "timed_passing_cases": 8892,
   "missing_timings": 0,
-  "min": 5725,
-  "p50": 15296,
-  "mean": 21263,
-  "p95": 46655,
-  "p99": 107335,
-  "max": 915751,
+  "min": 6226,
+  "p50": 16644,
+  "mean": 23801,
+  "p95": 59121,
+  "p99": 128374,
+  "max": 707715,
   "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
  },
  "audit_type": "internal_automated_regression",

@@ -1,8 +1,8 @@
 run_id,check,required,passed,failed,errors
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Problem recognized,6620,6620,0,0
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Right calculator,8578,8578,0,0
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Right page address,8578,8578,0,0
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Right PatternIQ rule,5887,5887,0,0
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Answer checked,7442,7442,0,0
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Answer unchanged,1136,1136,0,0
-5cc24bd5-3dc9-4216-9d99-ab2ee50f7211,Calculation steps,0,0,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Problem recognized,6624,6624,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Right calculator,8892,8892,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Right page address,8892,8892,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Right PatternIQ rule,5887,5887,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Answer checked,7757,7757,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Answer unchanged,1135,1135,0,0
+1061731a-a1dc-4a49-841c-96f85d1cd1e5,Calculation steps,0,0,0,0
