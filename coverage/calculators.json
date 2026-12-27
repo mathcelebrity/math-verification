@@ -1,34 +1,34 @@
 {
- "run_id": "3739b313-8bae-49c1-8051-32b731605edf",
+ "run_id": "364c4b5a-5f20-47dc-ae13-00b245c6c149",
  "counted": "calculators on the website, without practice exams and summaries",
  "active": 748,
- "answer_checked": 648,
- "any_test": 676,
+ "answer_checked": 680,
+ "any_test": 686,
  "by_subject": {
   "basic": {
    "subject": "Basic math",
    "active_calculators": 86,
-   "answer_checked_calculators": 70,
-   "any_test_calculators": 81,
-   "answer_checked_problems": 141,
+   "answer_checked_calculators": 81,
+   "any_test_calculators": 83,
+   "answer_checked_problems": 155,
    "unchanged_problems": 171,
    "not_passed": 0
   },
   "stats": {
    "subject": "Statistics",
    "active_calculators": 75,
-   "answer_checked_calculators": 69,
-   "any_test_calculators": 70,
-   "answer_checked_problems": 204,
+   "answer_checked_calculators": 71,
+   "any_test_calculators": 71,
+   "answer_checked_problems": 206,
    "unchanged_problems": 47,
    "not_passed": 0
   },
   "geometry": {
    "subject": "Geometry",
    "active_calculators": 67,
-   "answer_checked_calculators": 53,
-   "any_test_calculators": 54,
-   "answer_checked_problems": 721,
+   "answer_checked_calculators": 55,
+   "any_test_calculators": 55,
+   "answer_checked_problems": 726,
    "unchanged_problems": 41,
    "not_passed": 0
   },
@@ -53,27 +53,27 @@
   "discrete": {
    "subject": "Discrete math",
    "active_calculators": 49,
-   "answer_checked_calculators": 44,
-   "any_test_calculators": 45,
-   "answer_checked_problems": 137,
+   "answer_checked_calculators": 47,
+   "any_test_calculators": 47,
+   "answer_checked_problems": 140,
    "unchanged_problems": 77,
    "not_passed": 0
   },
   "algebra": {
    "subject": "Algebra",
    "active_calculators": 46,
-   "answer_checked_calculators": 42,
+   "answer_checked_calculators": 43,
    "any_test_calculators": 44,
-   "answer_checked_problems": 150,
+   "answer_checked_problems": 153,
    "unchanged_problems": 103,
    "not_passed": 0
   },
   "other": {
    "subject": "Other",
    "active_calculators": 46,
-   "answer_checked_calculators": 40,
-   "any_test_calculators": 41,
-   "answer_checked_problems": 1006,
+   "answer_checked_calculators": 41,
+   "any_test_calculators": 42,
+   "answer_checked_problems": 1010,
    "unchanged_problems": 64,
    "not_passed": 0
   },
@@ -89,9 +89,9 @@
   "precalculus": {
    "subject": "Pre-calculus",
    "active_calculators": 29,
-   "answer_checked_calculators": 24,
-   "any_test_calculators": 28,
-   "answer_checked_problems": 112,
+   "answer_checked_calculators": 29,
+   "any_test_calculators": 29,
+   "answer_checked_problems": 121,
    "unchanged_problems": 79,
    "not_passed": 0
   },
@@ -107,18 +107,18 @@
   "calculus": {
    "subject": "Calculus",
    "active_calculators": 21,
-   "answer_checked_calculators": 16,
+   "answer_checked_calculators": 17,
    "any_test_calculators": 17,
-   "answer_checked_problems": 30,
+   "answer_checked_problems": 37,
    "unchanged_problems": 45,
    "not_passed": 0
   },
   "convert": {
    "subject": "Conversions",
    "active_calculators": 20,
-   "answer_checked_calculators": 18,
+   "answer_checked_calculators": 20,
    "any_test_calculators": 20,
-   "answer_checked_problems": 798,
+   "answer_checked_problems": 801,
    "unchanged_problems": 89,
    "not_passed": 0
   },
@@ -134,9 +134,9 @@
   "econ": {
    "subject": "Economics",
    "active_calculators": 17,
-   "answer_checked_calculators": 16,
-   "any_test_calculators": 16,
-   "answer_checked_problems": 74,
+   "answer_checked_calculators": 17,
+   "any_test_calculators": 17,
+   "answer_checked_problems": 75,
    "unchanged_problems": 7,
    "not_passed": 0
   },
@@ -161,9 +161,9 @@
   "misc": {
    "subject": "Miscellaneous",
    "active_calculators": 12,
-   "answer_checked_calculators": 2,
+   "answer_checked_calculators": 4,
    "any_test_calculators": 5,
-   "answer_checked_problems": 4,
+   "answer_checked_problems": 6,
    "unchanged_problems": 6,
    "not_passed": 0
   },
@@ -190,7 +190,7 @@
    "active_calculators": 8,
    "answer_checked_calculators": 1,
    "any_test_calculators": 1,
-   "answer_checked_problems": 3,
+   "answer_checked_problems": 34,
    "unchanged_problems": 0,
    "not_passed": 0
   },
@@ -233,9 +233,9 @@
   "actuary": {
    "subject": "Actuarial",
    "active_calculators": 2,
-   "answer_checked_calculators": 1,
-   "any_test_calculators": 1,
-   "answer_checked_problems": 2,
+   "answer_checked_calculators": 2,
+   "any_test_calculators": 2,
+   "answer_checked_problems": 4,
    "unchanged_problems": 0,
    "not_passed": 0
   },

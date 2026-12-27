@@ -1,24 +1,24 @@
 # Regression verification report
 
-**✅ Passed** · 8,492 passed of 8,492 planned · finished 2026-12-27T19:05:51Z
+**✅ Passed** · 8,578 passed of 8,578 planned · finished 2026-12-27T19:55:23Z
 
 | | |
 |---|---|
-| Release tested | site-2026-12-27-13 |
-| Test list | 2026.12-15 (approved by the owner) |
+| Release tested | site-2026-12-27-14 |
+| Test list | 2026.12-17 (approved by the owner) |
 | Scope and place | Full list, local copy of the released code |
 | Failed / errors / skipped / missing | 0 / 0 / 0 / 0 |
-| Run | `3739b313-8bae-49c1-8051-32b731605edf` |
+| Run | `364c4b5a-5f20-47dc-ae13-00b245c6c149` |
 
 ## What was checked
 
 | Check | Required | Passed | Failed | Errors |
 |---|---|---|---|---|
 | Problem recognized | 6,620 | 6,620 | 0 | 0 |
-| Right calculator | 8,492 | 8,492 | 0 | 0 |
-| Right page address | 8,492 | 8,492 | 0 | 0 |
+| Right calculator | 8,578 | 8,578 | 0 | 0 |
+| Right page address | 8,578 | 8,578 | 0 | 0 |
 | Right PatternIQ rule | 5,887 | 5,887 | 0 | 0 |
-| Answer checked | 7,356 | 7,356 | 0 | 0 |
+| Answer checked | 7,442 | 7,442 | 0 | 0 |
 | Answer unchanged | 1,136 | 1,136 | 0 | 0 |
 | Calculation steps | N/A | N/A | N/A | N/A |
 
@@ -26,45 +26,45 @@
 
 ## How much is covered
 
-- Calculators with answer-checked problems: **648 of 748**. With any test: 676 of 748.
+- Calculators with answer-checked problems: **680 of 748**. With any test: 686 of 748.
 - PatternIQ™ rules used by the tests: **409 of 1,257**.
-- 4,763 of the 7,356 answer-checked problems belong to the eight largest calculators.
+- 4,763 of the 7,442 answer-checked problems belong to the eight largest calculators.
 
 | Subject | Calculators | With checked answers | With any test | Checked problems | Unchanged problems | Not passed |
 |---|---|---|---|---|---|---|
-| Basic math | 86 | 70 | 81 | 141 | 171 | 0 |
-| Statistics | 75 | 69 | 70 | 204 | 47 | 0 |
-| Geometry | 67 | 53 | 54 | 721 | 41 | 0 |
+| Basic math | 86 | 81 | 83 | 155 | 171 | 0 |
+| Statistics | 75 | 71 | 71 | 206 | 47 | 0 |
+| Geometry | 67 | 55 | 55 | 726 | 41 | 0 |
 | Finance | 62 | 58 | 59 | 194 | 41 | 0 |
 | Pre-algebra | 55 | 47 | 47 | 964 | 163 | 0 |
-| Discrete math | 49 | 44 | 45 | 137 | 77 | 0 |
-| Algebra | 46 | 42 | 44 | 150 | 103 | 0 |
-| Other | 46 | 40 | 41 | 1,006 | 64 | 0 |
+| Discrete math | 49 | 47 | 47 | 140 | 77 | 0 |
+| Algebra | 46 | 43 | 44 | 153 | 103 | 0 |
+| Other | 46 | 41 | 42 | 1,010 | 64 | 0 |
 | Word problems | 41 | 41 | 41 | 124 | 45 | 0 |
-| Pre-calculus | 29 | 24 | 28 | 112 | 79 | 0 |
+| Pre-calculus | 29 | 29 | 29 | 121 | 79 | 0 |
 | Physics | 23 | 23 | 23 | 158 | 35 | 0 |
-| Calculus | 21 | 16 | 17 | 30 | 45 | 0 |
-| Conversions | 20 | 18 | 20 | 798 | 89 | 0 |
+| Calculus | 21 | 17 | 17 | 37 | 45 | 0 |
+| Conversions | 20 | 20 | 20 | 801 | 89 | 0 |
 | Trigonometry | 20 | 18 | 18 | 2,304 | 39 | 0 |
-| Economics | 17 | 16 | 16 | 74 | 7 | 0 |
+| Economics | 17 | 17 | 17 | 75 | 7 | 0 |
 | Chemistry | 16 | 16 | 16 | 75 | 46 | 0 |
 | Accounting | 12 | 11 | 11 | 26 | 3 | 0 |
-| Miscellaneous | 12 | 2 | 5 | 4 | 6 | 0 |
+| Miscellaneous | 12 | 4 | 5 | 6 | 6 | 0 |
 | Linear algebra | 10 | 10 | 10 | 29 | 7 | 0 |
 | Gaming | 8 | 7 | 7 | 24 | 26 | 0 |
-| Language | 8 | 1 | 1 | 3 | 0 | 0 |
+| Language | 8 | 1 | 1 | 34 | 0 | 0 |
 | Set theory | 7 | 5 | 5 | 7 | 0 | 0 |
 | Capital budgeting | 5 | 5 | 5 | 17 | 0 | 0 |
 | Health | 5 | 5 | 5 | 23 | 1 | 0 |
 | Engineering | 4 | 4 | 4 | 26 | 1 | 0 |
-| Actuarial | 2 | 1 | 1 | 2 | 0 | 0 |
+| Actuarial | 2 | 2 | 2 | 4 | 0 | 0 |
 | Biology | 2 | 2 | 2 | 3 | 0 | 0 |
 
 ## Timing appendix
 
 These times come from the correctness run. They are not benchmark results: see the [speed benchmark](benchmarks/latest.md).
 
-Median 15,699 µs, 95th percentile 53,258 µs, 99th percentile 124,251 µs, 8,492 timed problems. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
+Median 14,894 µs, 95th percentile 43,911 µs, 99th percentile 108,364 µs, 8,578 timed problems. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
 
 ## Limits
 

@@ -1,8 +1,8 @@
 run_id,check,required,passed,failed,errors
-3739b313-8bae-49c1-8051-32b731605edf,Problem recognized,6620,6620,0,0
-3739b313-8bae-49c1-8051-32b731605edf,Right calculator,8492,8492,0,0
-3739b313-8bae-49c1-8051-32b731605edf,Right page address,8492,8492,0,0
-3739b313-8bae-49c1-8051-32b731605edf,Right PatternIQ rule,5887,5887,0,0
-3739b313-8bae-49c1-8051-32b731605edf,Answer checked,7356,7356,0,0
-3739b313-8bae-49c1-8051-32b731605edf,Answer unchanged,1136,1136,0,0
-3739b313-8bae-49c1-8051-32b731605edf,Calculation steps,0,0,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Problem recognized,6620,6620,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Right calculator,8578,8578,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Right page address,8578,8578,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Right PatternIQ rule,5887,5887,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Answer checked,7442,7442,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Answer unchanged,1136,1136,0,0
+364c4b5a-5f20-47dc-ae13-00b245c6c149,Calculation steps,0,0,0,0
