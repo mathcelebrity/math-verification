@@ -1,16 +1,16 @@
 {
- "run_id": "41c5d35b-86e8-4ccd-83a9-344cdc41650f",
+ "run_id": "3739b313-8bae-49c1-8051-32b731605edf",
  "counted": "calculators on the website, without practice exams and summaries",
  "active": 748,
- "answer_checked": 599,
- "any_test": 647,
+ "answer_checked": 648,
+ "any_test": 676,
  "by_subject": {
   "basic": {
    "subject": "Basic math",
    "active_calculators": 86,
-   "answer_checked_calculators": 64,
-   "any_test_calculators": 79,
-   "answer_checked_problems": 131,
+   "answer_checked_calculators": 70,
+   "any_test_calculators": 81,
+   "answer_checked_problems": 141,
    "unchanged_problems": 171,
    "not_passed": 0
   },
@@ -35,63 +35,63 @@
   "finance": {
    "subject": "Finance",
    "active_calculators": 62,
-   "answer_checked_calculators": 57,
-   "any_test_calculators": 58,
-   "answer_checked_problems": 192,
+   "answer_checked_calculators": 58,
+   "any_test_calculators": 59,
+   "answer_checked_problems": 194,
    "unchanged_problems": 41,
    "not_passed": 0
   },
   "prealgebra": {
    "subject": "Pre-algebra",
    "active_calculators": 55,
-   "answer_checked_calculators": 45,
-   "any_test_calculators": 45,
-   "answer_checked_problems": 960,
+   "answer_checked_calculators": 47,
+   "any_test_calculators": 47,
+   "answer_checked_problems": 964,
    "unchanged_problems": 163,
    "not_passed": 0
   },
   "discrete": {
    "subject": "Discrete math",
    "active_calculators": 49,
-   "answer_checked_calculators": 39,
-   "any_test_calculators": 42,
-   "answer_checked_problems": 121,
+   "answer_checked_calculators": 44,
+   "any_test_calculators": 45,
+   "answer_checked_problems": 137,
    "unchanged_problems": 77,
    "not_passed": 0
   },
   "algebra": {
    "subject": "Algebra",
    "active_calculators": 46,
-   "answer_checked_calculators": 34,
-   "any_test_calculators": 40,
-   "answer_checked_problems": 114,
+   "answer_checked_calculators": 42,
+   "any_test_calculators": 44,
+   "answer_checked_problems": 150,
    "unchanged_problems": 103,
    "not_passed": 0
   },
   "other": {
    "subject": "Other",
    "active_calculators": 46,
-   "answer_checked_calculators": 29,
-   "any_test_calculators": 35,
-   "answer_checked_problems": 975,
+   "answer_checked_calculators": 40,
+   "any_test_calculators": 41,
+   "answer_checked_problems": 1006,
    "unchanged_problems": 64,
    "not_passed": 0
   },
   "wordprob": {
    "subject": "Word problems",
    "active_calculators": 41,
-   "answer_checked_calculators": 37,
-   "any_test_calculators": 38,
-   "answer_checked_problems": 115,
+   "answer_checked_calculators": 41,
+   "any_test_calculators": 41,
+   "answer_checked_problems": 124,
    "unchanged_problems": 45,
    "not_passed": 0
   },
   "precalculus": {
    "subject": "Pre-calculus",
    "active_calculators": 29,
-   "answer_checked_calculators": 22,
-   "any_test_calculators": 26,
-   "answer_checked_problems": 107,
+   "answer_checked_calculators": 24,
+   "any_test_calculators": 28,
+   "answer_checked_problems": 112,
    "unchanged_problems": 79,
    "not_passed": 0
   },
@@ -107,27 +107,27 @@
   "calculus": {
    "subject": "Calculus",
    "active_calculators": 21,
-   "answer_checked_calculators": 14,
-   "any_test_calculators": 16,
-   "answer_checked_problems": 26,
+   "answer_checked_calculators": 16,
+   "any_test_calculators": 17,
+   "answer_checked_problems": 30,
    "unchanged_problems": 45,
    "not_passed": 0
   },
   "convert": {
    "subject": "Conversions",
    "active_calculators": 20,
-   "answer_checked_calculators": 17,
-   "any_test_calculators": 19,
-   "answer_checked_problems": 795,
+   "answer_checked_calculators": 18,
+   "any_test_calculators": 20,
+   "answer_checked_problems": 798,
    "unchanged_problems": 89,
    "not_passed": 0
   },
   "trig": {
    "subject": "Trigonometry",
    "active_calculators": 20,
-   "answer_checked_calculators": 17,
+   "answer_checked_calculators": 18,
    "any_test_calculators": 18,
-   "answer_checked_problems": 2301,
+   "answer_checked_problems": 2304,
    "unchanged_problems": 39,
    "not_passed": 0
   },
@@ -143,9 +143,9 @@
   "chemistry": {
    "subject": "Chemistry",
    "active_calculators": 16,
-   "answer_checked_calculators": 15,
+   "answer_checked_calculators": 16,
    "any_test_calculators": 16,
-   "answer_checked_problems": 74,
+   "answer_checked_problems": 75,
    "unchanged_problems": 46,
    "not_passed": 0
   },
@@ -170,18 +170,18 @@
   "linear": {
    "subject": "Linear algebra",
    "active_calculators": 10,
-   "answer_checked_calculators": 7,
-   "any_test_calculators": 8,
-   "answer_checked_problems": 22,
+   "answer_checked_calculators": 10,
+   "any_test_calculators": 10,
+   "answer_checked_problems": 29,
    "unchanged_problems": 7,
    "not_passed": 0
   },
   "gaming": {
    "subject": "Gaming",
    "active_calculators": 8,
-   "answer_checked_calculators": 6,
-   "any_test_calculators": 6,
-   "answer_checked_problems": 22,
+   "answer_checked_calculators": 7,
+   "any_test_calculators": 7,
+   "answer_checked_problems": 24,
    "unchanged_problems": 26,
    "not_passed": 0
   },
@@ -197,9 +197,9 @@
   "settheory": {
    "subject": "Set theory",
    "active_calculators": 7,
-   "answer_checked_calculators": 4,
-   "any_test_calculators": 4,
-   "answer_checked_problems": 6,
+   "answer_checked_calculators": 5,
+   "any_test_calculators": 5,
+   "answer_checked_problems": 7,
    "unchanged_problems": 0,
    "not_passed": 0
   },

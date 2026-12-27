@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
  "report_type": "regression",
- "run_id": "41c5d35b-86e8-4ccd-83a9-344cdc41650f",
- "release_id": "site-2026-12-27-11",
- "suite_version": "2026.12-12",
- "suite_manifest_sha256": "ce6ac489ae536f7e276920d08707b3e870b92e6ad51e790a88851868c22f694f",
+ "run_id": "3739b313-8bae-49c1-8051-32b731605edf",
+ "release_id": "site-2026-12-27-13",
+ "suite_version": "2026.12-15",
+ "suite_manifest_sha256": "f625937626e79f394853dc5834ddf00ce0aec98f1a6d0feabe727dca2e11832e",
  "suite_approval": "approved",
  "scope": "full",
  "environment": "local copy of the released code",
  "status": "passed",
- "started_at": "2026-12-27T17:02:38Z",
- "finished_at": "2026-12-27T17:07:28Z",
+ "started_at": "2026-12-27T19:01:29Z",
+ "finished_at": "2026-12-27T19:05:51Z",
  "counts": {
-  "planned": 8358,
+  "planned": 8492,
   "errors": 0,
   "failed": 0,
   "missing": 0,
-  "passed": 8358,
+  "passed": 8492,
   "skipped": 0
  },
  "problems": {
-  "answer_checked": 7222,
+  "answer_checked": 7356,
   "unchanged_only": 1136,
   "answer_checked_in_8_largest_calculators": 4763
  },
@@ -30,18 +30,18 @@
    "passed": 6620,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 1738
+   "not_applicable": 1872
   },
   "calculator": {
-   "required": 8358,
-   "passed": 8358,
+   "required": 8492,
+   "passed": 8492,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
   },
   "landing_url": {
-   "required": 8358,
-   "passed": 8358,
+   "required": 8492,
+   "passed": 8492,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
@@ -51,11 +51,11 @@
    "passed": 5887,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 2471
+   "not_applicable": 2605
   },
   "answer": {
-   "required": 7222,
-   "passed": 7222,
+   "required": 7356,
+   "passed": 7356,
    "failed": 0,
    "errors": 0,
    "not_applicable": 1136
@@ -65,21 +65,21 @@
    "passed": 1136,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 7222
+   "not_applicable": 7356
   },
   "steps": {
    "required": 0,
    "passed": 0,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 8358
+   "not_applicable": 8492
   }
  },
  "coverage": {
   "calculators": {
    "active": 748,
-   "answer_checked": 599,
-   "any_test": 647
+   "answer_checked": 648,
+   "any_test": 676
   },
   "patterns": {
    "active": 1257,
@@ -90,9 +90,9 @@
    "basic": {
     "subject": "Basic math",
     "active_calculators": 86,
-    "answer_checked_calculators": 64,
-    "any_test_calculators": 79,
-    "answer_checked_problems": 131,
+    "answer_checked_calculators": 70,
+    "any_test_calculators": 81,
+    "answer_checked_problems": 141,
     "unchanged_problems": 171,
     "not_passed": 0
    },
@@ -117,63 +117,63 @@
    "finance": {
     "subject": "Finance",
     "active_calculators": 62,
-    "answer_checked_calculators": 57,
-    "any_test_calculators": 58,
-    "answer_checked_problems": 192,
+    "answer_checked_calculators": 58,
+    "any_test_calculators": 59,
+    "answer_checked_problems": 194,
     "unchanged_problems": 41,
     "not_passed": 0
    },
    "prealgebra": {
     "subject": "Pre-algebra",
     "active_calculators": 55,
-    "answer_checked_calculators": 45,
-    "any_test_calculators": 45,
-    "answer_checked_problems": 960,
+    "answer_checked_calculators": 47,
+    "any_test_calculators": 47,
+    "answer_checked_problems": 964,
     "unchanged_problems": 163,
     "not_passed": 0
    },
    "discrete": {
     "subject": "Discrete math",
     "active_calculators": 49,
-    "answer_checked_calculators": 39,
-    "any_test_calculators": 42,
-    "answer_checked_problems": 121,
+    "answer_checked_calculators": 44,
+    "any_test_calculators": 45,
+    "answer_checked_problems": 137,
     "unchanged_problems": 77,
     "not_passed": 0
    },
    "algebra": {
     "subject": "Algebra",
     "active_calculators": 46,
-    "answer_checked_calculators": 34,
-    "any_test_calculators": 40,
-    "answer_checked_problems": 114,
+    "answer_checked_calculators": 42,
+    "any_test_calculators": 44,
+    "answer_checked_problems": 150,
     "unchanged_problems": 103,
     "not_passed": 0
    },
    "other": {
     "subject": "Other",
     "active_calculators": 46,
-    "answer_checked_calculators": 29,
-    "any_test_calculators": 35,
-    "answer_checked_problems": 975,
+    "answer_checked_calculators": 40,
+    "any_test_calculators": 41,
+    "answer_checked_problems": 1006,
     "unchanged_problems": 64,
     "not_passed": 0
    },
    "wordprob": {
     "subject": "Word problems",
     "active_calculators": 41,
-    "answer_checked_calculators": 37,
-    "any_test_calculators": 38,
-    "answer_checked_problems": 115,
+    "answer_checked_calculators": 41,
+    "any_test_calculators": 41,
+    "answer_checked_problems": 124,
     "unchanged_problems": 45,
     "not_passed": 0
    },
    "precalculus": {
     "subject": "Pre-calculus",
     "active_calculators": 29,
-    "answer_checked_calculators": 22,
-    "any_test_calculators": 26,
-    "answer_checked_problems": 107,
+    "answer_checked_calculators": 24,
+    "any_test_calculators": 28,
+    "answer_checked_problems": 112,
     "unchanged_problems": 79,
     "not_passed": 0
    },
@@ -189,27 +189,27 @@
    "calculus": {
     "subject": "Calculus",
     "active_calculators": 21,
-    "answer_checked_calculators": 14,
-    "any_test_calculators": 16,
-    "answer_checked_problems": 26,
+    "answer_checked_calculators": 16,
+    "any_test_calculators": 17,
+    "answer_checked_problems": 30,
     "unchanged_problems": 45,
     "not_passed": 0
    },
    "convert": {
     "subject": "Conversions",
     "active_calculators": 20,
-    "answer_checked_calculators": 17,
-    "any_test_calculators": 19,
-    "answer_checked_problems": 795,
+    "answer_checked_calculators": 18,
+    "any_test_calculators": 20,
+    "answer_checked_problems": 798,
     "unchanged_problems": 89,
     "not_passed": 0
    },
    "trig": {
     "subject": "Trigonometry",
     "active_calculators": 20,
-    "answer_checked_calculators": 17,
+    "answer_checked_calculators": 18,
     "any_test_calculators": 18,
-    "answer_checked_problems": 2301,
+    "answer_checked_problems": 2304,
     "unchanged_problems": 39,
     "not_passed": 0
    },
@@ -225,9 +225,9 @@
    "chemistry": {
     "subject": "Chemistry",
     "active_calculators": 16,
-    "answer_checked_calculators": 15,
+    "answer_checked_calculators": 16,
     "any_test_calculators": 16,
-    "answer_checked_problems": 74,
+    "answer_checked_problems": 75,
     "unchanged_problems": 46,
     "not_passed": 0
    },
@@ -252,18 +252,18 @@
    "linear": {
     "subject": "Linear algebra",
     "active_calculators": 10,
-    "answer_checked_calculators": 7,
-    "any_test_calculators": 8,
-    "answer_checked_problems": 22,
+    "answer_checked_calculators": 10,
+    "any_test_calculators": 10,
+    "answer_checked_problems": 29,
     "unchanged_problems": 7,
     "not_passed": 0
    },
    "gaming": {
     "subject": "Gaming",
     "active_calculators": 8,
-    "answer_checked_calculators": 6,
-    "any_test_calculators": 6,
-    "answer_checked_problems": 22,
+    "answer_checked_calculators": 7,
+    "any_test_calculators": 7,
+    "answer_checked_problems": 24,
     "unchanged_problems": 26,
     "not_passed": 0
    },
@@ -279,9 +279,9 @@
    "settheory": {
     "subject": "Set theory",
     "active_calculators": 7,
-    "answer_checked_calculators": 4,
-    "any_test_calculators": 4,
-    "answer_checked_problems": 6,
+    "answer_checked_calculators": 5,
+    "any_test_calculators": 5,
+    "answer_checked_problems": 7,
     "unchanged_problems": 0,
     "not_passed": 0
    },
@@ -336,14 +336,14 @@
   "unit": "microseconds",
   "metric": "calculator_page_elapsed_us",
   "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
-  "timed_passing_cases": 8358,
+  "timed_passing_cases": 8492,
   "missing_timings": 0,
-  "min": 5644,
-  "p50": 16124,
-  "mean": 24556,
-  "p95": 63933,
-  "p99": 138303,
-  "max": 615749,
+  "min": 6578,
+  "p50": 15699,
+  "mean": 22731,
+  "p95": 53258,
+  "p99": 124251,
+  "max": 1300194,
   "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
  },
  "audit_type": "internal_automated_regression",
