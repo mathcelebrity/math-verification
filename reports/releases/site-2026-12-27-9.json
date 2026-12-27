@@ -1,0 +1,360 @@
+{
+ "schema_version": 1,
+ "report_type": "regression",
+ "run_id": "578a6f46-a961-4058-8197-9424f72bf787",
+ "release_id": "site-2026-12-27-9",
+ "suite_version": "2026.12-8",
+ "suite_manifest_sha256": "21574cff2a6732b8b3389624024f60e235012d19242f9d014e45186007c7390c",
+ "suite_approval": "approved",
+ "scope": "full",
+ "environment": "local copy of the released code",
+ "status": "passed",
+ "started_at": "2026-12-27T15:30:33Z",
+ "finished_at": "2026-12-27T15:34:22Z",
+ "counts": {
+  "planned": 7893,
+  "errors": 0,
+  "failed": 0,
+  "missing": 0,
+  "passed": 7893,
+  "skipped": 0
+ },
+ "problems": {
+  "answer_checked": 6757,
+  "unchanged_only": 1136,
+  "answer_checked_in_8_largest_calculators": 4763
+ },
+ "assertions": {
+  "recognition": {
+   "required": 6620,
+   "passed": 6620,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 1273
+  },
+  "calculator": {
+   "required": 7893,
+   "passed": 7893,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 0
+  },
+  "landing_url": {
+   "required": 7893,
+   "passed": 7893,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 0
+  },
+  "pattern": {
+   "required": 5887,
+   "passed": 5887,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 2006
+  },
+  "answer": {
+   "required": 6757,
+   "passed": 6757,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 1136
+  },
+  "unchanged": {
+   "required": 1136,
+   "passed": 1136,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 6757
+  },
+  "steps": {
+   "required": 0,
+   "passed": 0,
+   "failed": 0,
+   "errors": 0,
+   "not_applicable": 7893
+  }
+ },
+ "coverage": {
+  "calculators": {
+   "active": 748,
+   "answer_checked": 426,
+   "any_test": 608
+  },
+  "patterns": {
+   "active": 1257,
+   "tested": 409,
+   "all_passed": 409
+  },
+  "by_subject": {
+   "basic": {
+    "subject": "Basic math",
+    "active_calculators": 86,
+    "answer_checked_calculators": 19,
+    "any_test_calculators": 70,
+    "answer_checked_problems": 31,
+    "unchanged_problems": 171,
+    "not_passed": 0
+   },
+   "stats": {
+    "subject": "Statistics",
+    "active_calculators": 75,
+    "answer_checked_calculators": 66,
+    "any_test_calculators": 69,
+    "answer_checked_problems": 191,
+    "unchanged_problems": 47,
+    "not_passed": 0
+   },
+   "geometry": {
+    "subject": "Geometry",
+    "active_calculators": 67,
+    "answer_checked_calculators": 53,
+    "any_test_calculators": 54,
+    "answer_checked_problems": 721,
+    "unchanged_problems": 41,
+    "not_passed": 0
+   },
+   "finance": {
+    "subject": "Finance",
+    "active_calculators": 62,
+    "answer_checked_calculators": 57,
+    "any_test_calculators": 58,
+    "answer_checked_problems": 192,
+    "unchanged_problems": 41,
+    "not_passed": 0
+   },
+   "prealgebra": {
+    "subject": "Pre-algebra",
+    "active_calculators": 55,
+    "answer_checked_calculators": 18,
+    "any_test_calculators": 42,
+    "answer_checked_problems": 893,
+    "unchanged_problems": 163,
+    "not_passed": 0
+   },
+   "discrete": {
+    "subject": "Discrete math",
+    "active_calculators": 49,
+    "answer_checked_calculators": 23,
+    "any_test_calculators": 39,
+    "answer_checked_problems": 79,
+    "unchanged_problems": 77,
+    "not_passed": 0
+   },
+   "algebra": {
+    "subject": "Algebra",
+    "active_calculators": 46,
+    "answer_checked_calculators": 18,
+    "any_test_calculators": 36,
+    "answer_checked_problems": 59,
+    "unchanged_problems": 103,
+    "not_passed": 0
+   },
+   "other": {
+    "subject": "Other",
+    "active_calculators": 46,
+    "answer_checked_calculators": 14,
+    "any_test_calculators": 29,
+    "answer_checked_problems": 929,
+    "unchanged_problems": 64,
+    "not_passed": 0
+   },
+   "wordprob": {
+    "subject": "Word problems",
+    "active_calculators": 41,
+    "answer_checked_calculators": 32,
+    "any_test_calculators": 34,
+    "answer_checked_problems": 92,
+    "unchanged_problems": 45,
+    "not_passed": 0
+   },
+   "precalculus": {
+    "subject": "Pre-calculus",
+    "active_calculators": 29,
+    "answer_checked_calculators": 11,
+    "any_test_calculators": 26,
+    "answer_checked_problems": 74,
+    "unchanged_problems": 79,
+    "not_passed": 0
+   },
+   "physics": {
+    "subject": "Physics",
+    "active_calculators": 23,
+    "answer_checked_calculators": 23,
+    "any_test_calculators": 23,
+    "answer_checked_problems": 158,
+    "unchanged_problems": 35,
+    "not_passed": 0
+   },
+   "calculus": {
+    "subject": "Calculus",
+    "active_calculators": 21,
+    "answer_checked_calculators": 2,
+    "any_test_calculators": 16,
+    "answer_checked_problems": 2,
+    "unchanged_problems": 45,
+    "not_passed": 0
+   },
+   "convert": {
+    "subject": "Conversions",
+    "active_calculators": 20,
+    "answer_checked_calculators": 14,
+    "any_test_calculators": 19,
+    "answer_checked_problems": 787,
+    "unchanged_problems": 89,
+    "not_passed": 0
+   },
+   "trig": {
+    "subject": "Trigonometry",
+    "active_calculators": 20,
+    "answer_checked_calculators": 11,
+    "any_test_calculators": 17,
+    "answer_checked_problems": 2289,
+    "unchanged_problems": 39,
+    "not_passed": 0
+   },
+   "econ": {
+    "subject": "Economics",
+    "active_calculators": 17,
+    "answer_checked_calculators": 16,
+    "any_test_calculators": 16,
+    "answer_checked_problems": 74,
+    "unchanged_problems": 7,
+    "not_passed": 0
+   },
+   "chemistry": {
+    "subject": "Chemistry",
+    "active_calculators": 16,
+    "answer_checked_calculators": 15,
+    "any_test_calculators": 16,
+    "answer_checked_problems": 74,
+    "unchanged_problems": 46,
+    "not_passed": 0
+   },
+   "accounting": {
+    "subject": "Accounting",
+    "active_calculators": 12,
+    "answer_checked_calculators": 11,
+    "any_test_calculators": 11,
+    "answer_checked_problems": 26,
+    "unchanged_problems": 3,
+    "not_passed": 0
+   },
+   "misc": {
+    "subject": "Miscellaneous",
+    "active_calculators": 12,
+    "answer_checked_calculators": 1,
+    "any_test_calculators": 5,
+    "answer_checked_problems": 2,
+    "unchanged_problems": 6,
+    "not_passed": 0
+   },
+   "linear": {
+    "subject": "Linear algebra",
+    "active_calculators": 10,
+    "answer_checked_calculators": 2,
+    "any_test_calculators": 5,
+    "answer_checked_problems": 4,
+    "unchanged_problems": 7,
+    "not_passed": 0
+   },
+   "gaming": {
+    "subject": "Gaming",
+    "active_calculators": 8,
+    "answer_checked_calculators": 2,
+    "any_test_calculators": 5,
+    "answer_checked_problems": 8,
+    "unchanged_problems": 26,
+    "not_passed": 0
+   },
+   "language": {
+    "subject": "Language",
+    "active_calculators": 8,
+    "answer_checked_calculators": 0,
+    "any_test_calculators": 0,
+    "answer_checked_problems": 0,
+    "unchanged_problems": 0,
+    "not_passed": 0
+   },
+   "settheory": {
+    "subject": "Set theory",
+    "active_calculators": 7,
+    "answer_checked_calculators": 2,
+    "any_test_calculators": 2,
+    "answer_checked_problems": 3,
+    "unchanged_problems": 0,
+    "not_passed": 0
+   },
+   "capital": {
+    "subject": "Capital budgeting",
+    "active_calculators": 5,
+    "answer_checked_calculators": 5,
+    "any_test_calculators": 5,
+    "answer_checked_problems": 17,
+    "unchanged_problems": 0,
+    "not_passed": 0
+   },
+   "health": {
+    "subject": "Health",
+    "active_calculators": 5,
+    "answer_checked_calculators": 5,
+    "any_test_calculators": 5,
+    "answer_checked_problems": 23,
+    "unchanged_problems": 1,
+    "not_passed": 0
+   },
+   "engine": {
+    "subject": "Engineering",
+    "active_calculators": 4,
+    "answer_checked_calculators": 4,
+    "any_test_calculators": 4,
+    "answer_checked_problems": 26,
+    "unchanged_problems": 1,
+    "not_passed": 0
+   },
+   "actuary": {
+    "subject": "Actuarial",
+    "active_calculators": 2,
+    "answer_checked_calculators": 0,
+    "any_test_calculators": 0,
+    "answer_checked_problems": 0,
+    "unchanged_problems": 0,
+    "not_passed": 0
+   },
+   "biology": {
+    "subject": "Biology",
+    "active_calculators": 2,
+    "answer_checked_calculators": 2,
+    "any_test_calculators": 2,
+    "answer_checked_problems": 3,
+    "unchanged_problems": 0,
+    "not_passed": 0
+   }
+  }
+ },
+ "timing_appendix": {
+  "unit": "microseconds",
+  "metric": "calculator_page_elapsed_us",
+  "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
+  "timed_passing_cases": 7893,
+  "missing_timings": 0,
+  "min": 6495,
+  "p50": 14309,
+  "mean": 19170,
+  "p95": 38895,
+  "p99": 105436,
+  "max": 567811,
+  "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
+ },
+ "audit_type": "internal_automated_regression",
+ "methodology_url": "https://github.com/mathcelebrity/math-verification/blob/main/METHODOLOGY.md",
+ "limitations": [
+  "This is MathCelebrity's own automated testing. It is not a certification or an audit by another organization.",
+  "The results cover the listed test problems only. They do not prove that every possible problem is answered correctly.",
+  "\"Answer checked\" problems have an answer worked out by a separate program or by hand. \"Unchanged\" problems are compared only with our own earlier answer, so they catch changes but do not prove that the answer is right.",
+  "The problems are not spread evenly: eight calculators have most of the answer-checked problems. The coverage table shows how many calculators have none.",
+  "Calculation steps are not checked yet, because no calculator gives its steps as data.",
+  "PHP warnings in the log are counted privately and do not fail a run.",
+  "Tests run on a local copy of the released code, not on the public website."
+ ]
+}

@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "9a9aa390-bedc-42ce-bbc8-86595a8a3555",
+ "benchmark_run_id": "37b977a1-2cbb-467a-9712-5ea840a92410",
  "unit": "microseconds",
  "by_subject": {
   "finance": {
    "subject": "Finance",
    "cases": 3,
-   "p50": 22398,
-   "p95": 24400
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 22280,
-   "p95": 68178
-  },
-  "misc": {
-   "subject": "Miscellaneous",
-   "cases": 1,
-   "p50": 22226,
-   "p95": 22226
-  },
-  "linear": {
-   "subject": "Linear algebra",
-   "cases": 2,
-   "p50": 22190,
-   "p95": 31002
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21778,
-   "p95": 32646
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21640,
-   "p95": 25526
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 21377,
-   "p95": 24477
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 17,
-   "p50": 21366,
-   "p95": 27301
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 21220,
-   "p95": 22778
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 21060,
-   "p95": 27664
-  },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 21027,
-   "p95": 21027
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 20953,
-   "p95": 24770
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 20828,
-   "p95": 26048
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 20632,
-   "p95": 26010
-  },
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 20602,
-   "p95": 20602
-  },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 20145,
-   "p95": 20426
+   "p50": 21706,
+   "p95": 24526
   },
   "calculus": {
    "subject": "Calculus",
    "cases": 1,
-   "p50": 20118,
-   "p95": 20118
+   "p50": 21410,
+   "p95": 21410
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 20668,
+   "p95": 21748
+  },
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 20598,
+   "p95": 73554
   },
   "wordprob": {
    "subject": "Word problems",
    "cases": 6,
-   "p50": 20030,
-   "p95": 23578
+   "p50": 20434,
+   "p95": 21190
+  },
+  "linear": {
+   "subject": "Linear algebra",
+   "cases": 2,
+   "p50": 20277,
+   "p95": 25935
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 20151,
+   "p95": 22604
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 20090,
+   "p95": 31493
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 19882,
+   "p95": 28644
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 19876,
+   "p95": 23167
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 19768,
+   "p95": 25251
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 19740,
+   "p95": 22707
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 19699,
+   "p95": 22708
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 17,
+   "p50": 19520,
+   "p95": 25013
   },
   "physics": {
    "subject": "Physics",
    "cases": 3,
-   "p50": 19144,
-   "p95": 20476
+   "p50": 19404,
+   "p95": 20260
   },
-  "chemistry": {
-   "subject": "Chemistry",
+  "biology": {
+   "subject": "Biology",
    "cases": 1,
-   "p50": 18864,
-   "p95": 18864
+   "p50": 19004,
+   "p95": 19004
   },
   "gaming": {
    "subject": "Gaming",
    "cases": 2,
-   "p50": 18053,
-   "p95": 20815
+   "p50": 18763,
+   "p95": 19245
+  },
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 18660,
+   "p95": 18660
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 18439,
+   "p95": 18439
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 18250,
+   "p95": 18250
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 17126,
+   "p95": 18480
   }
  }
 }
