@@ -1,9 +1,9 @@
 {
- "run_id": "fea79790-5f4a-4074-b670-13c0eabf17c8",
+ "run_id": "a118d8a2-d5b8-4717-b839-cc1801fe9726",
  "counted": "calculators on the website, without practice exams and summaries",
  "active": 748,
- "answer_checked": 256,
- "any_test": 543,
+ "answer_checked": 359,
+ "any_test": 593,
  "by_subject": {
   "basic": {
    "subject": "Basic math",
@@ -26,10 +26,10 @@
   "geometry": {
    "subject": "Geometry",
    "active_calculators": 67,
-   "answer_checked_calculators": 13,
-   "any_test_calculators": 35,
-   "answer_checked_problems": 478,
-   "unchanged_problems": 50,
+   "answer_checked_calculators": 53,
+   "any_test_calculators": 54,
+   "answer_checked_problems": 651,
+   "unchanged_problems": 41,
    "not_passed": 0
   },
   "finance": {
@@ -98,9 +98,9 @@
   "physics": {
    "subject": "Physics",
    "active_calculators": 23,
-   "answer_checked_calculators": 3,
-   "any_test_calculators": 14,
-   "answer_checked_problems": 3,
+   "answer_checked_calculators": 23,
+   "any_test_calculators": 23,
+   "answer_checked_problems": 147,
    "unchanged_problems": 35,
    "not_passed": 0
   },
@@ -134,18 +134,18 @@
   "econ": {
    "subject": "Economics",
    "active_calculators": 17,
-   "answer_checked_calculators": 1,
-   "any_test_calculators": 7,
-   "answer_checked_problems": 2,
+   "answer_checked_calculators": 16,
+   "any_test_calculators": 16,
+   "answer_checked_problems": 72,
    "unchanged_problems": 7,
    "not_passed": 0
   },
   "chemistry": {
    "subject": "Chemistry",
    "active_calculators": 16,
-   "answer_checked_calculators": 2,
+   "answer_checked_calculators": 15,
    "any_test_calculators": 16,
-   "answer_checked_problems": 3,
+   "answer_checked_problems": 74,
    "unchanged_problems": 46,
    "not_passed": 0
   },
@@ -206,27 +206,27 @@
   "capital": {
    "subject": "Capital budgeting",
    "active_calculators": 5,
-   "answer_checked_calculators": 0,
-   "any_test_calculators": 0,
-   "answer_checked_problems": 0,
+   "answer_checked_calculators": 5,
+   "any_test_calculators": 5,
+   "answer_checked_problems": 17,
    "unchanged_problems": 0,
    "not_passed": 0
   },
   "health": {
    "subject": "Health",
    "active_calculators": 5,
-   "answer_checked_calculators": 0,
-   "any_test_calculators": 1,
-   "answer_checked_problems": 0,
+   "answer_checked_calculators": 5,
+   "any_test_calculators": 5,
+   "answer_checked_problems": 23,
    "unchanged_problems": 1,
    "not_passed": 0
   },
   "engine": {
    "subject": "Engineering",
    "active_calculators": 4,
-   "answer_checked_calculators": 0,
-   "any_test_calculators": 1,
-   "answer_checked_problems": 0,
+   "answer_checked_calculators": 4,
+   "any_test_calculators": 4,
+   "answer_checked_problems": 26,
    "unchanged_problems": 1,
    "not_passed": 0
   },
@@ -242,9 +242,9 @@
   "biology": {
    "subject": "Biology",
    "active_calculators": 2,
-   "answer_checked_calculators": 1,
-   "any_test_calculators": 1,
-   "answer_checked_problems": 1,
+   "answer_checked_calculators": 2,
+   "any_test_calculators": 2,
+   "answer_checked_problems": 3,
    "unchanged_problems": 0,
    "not_passed": 0
   }

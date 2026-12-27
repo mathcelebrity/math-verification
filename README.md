@@ -10,11 +10,11 @@ These are our own tests. They are not a certification by another organization, a
 
 ## Mathematical regression verification
 
-**✅ Passed** · **7,039 of 7,039** test problems passed, 0 did not · 2026-12-27T06:41:10Z · release site-2026-12-27-4 · test list 2026.12-5
+**✅ Passed** · **7,556 of 7,556** test problems passed, 0 did not · 2026-12-27T07:20:31Z · release site-2026-12-27-5 · test list 2026.12-7
 
-- 5,894 problems are compared with an answer worked out **apart from our calculators**, by a separate program or by hand.
-- 1,145 problems are compared only with our own earlier answer. They catch changes, but do not prove that the answer is right.
-- Answer-checked problems cover **256 of 748** calculators. 81% of them belong to eight calculators, so the list is wide in some subjects and thin in others.
+- 6,420 problems are compared with an answer worked out **apart from our calculators**, by a separate program or by hand.
+- 1,136 problems are compared only with our own earlier answer. They catch changes, but do not prove that the answer is right.
+- Answer-checked problems cover **359 of 748** calculators. 74% of them belong to eight calculators, so the list is wide in some subjects and thin in others.
 
 ![Bars: checks passed out of checks required, for each kind of check](charts/latest/accuracy-by-assertion.svg)
 
@@ -26,7 +26,7 @@ These are our own tests. They are not a certification by another organization, a
 
 ## Computational speed benchmarks
 
-Median **18,906 µs**, 95th percentile **22,092 µs**, 137 problems, 2026-12-27T06:42:28Z. This is the time of the whole calculator page program, without the search and the network. It is not the time of the mathematics alone.
+Median **19,698 µs**, 95th percentile **22,500 µs**, 137 problems, 2026-12-27T07:21:58Z. This is the time of the whole calculator page program, without the search and the network. It is not the time of the mathematics alone.
 
 ![Line: median and 95th percentile time of each benchmark](charts/latest/solver-time-history.svg)
 
