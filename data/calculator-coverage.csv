@@ -1,28 +1,28 @@
 subject,active_calculators,answer_checked_calculators,any_test_calculators,answer_checked_problems,unchanged_problems,not_passed
-Basic math,86,19,70,31,171,0
-Statistics,75,66,69,191,47,0
+Basic math,86,49,77,102,171,0
+Statistics,75,67,69,200,47,0
 Geometry,67,53,54,721,41,0
 Finance,62,57,58,192,41,0
-Pre-algebra,55,18,42,893,163,0
-Discrete math,49,23,39,79,77,0
-Algebra,46,18,36,59,103,0
-Other,46,14,29,929,64,0
-Word problems,41,32,34,92,45,0
-Pre-calculus,29,11,26,74,79,0
+Pre-algebra,55,29,43,920,163,0
+Discrete math,49,34,41,107,77,0
+Algebra,46,22,38,67,103,0
+Other,46,21,30,953,64,0
+Word problems,41,34,35,102,45,0
+Pre-calculus,29,14,26,86,79,0
 Physics,23,23,23,158,35,0
-Calculus,21,2,16,2,45,0
-Conversions,20,14,19,787,89,0
-Trigonometry,20,11,17,2289,39,0
+Calculus,21,10,16,17,45,0
+Conversions,20,16,19,793,89,0
+Trigonometry,20,12,17,2291,39,0
 Economics,17,16,16,74,7,0
 Chemistry,16,15,16,74,46,0
 Accounting,12,11,11,26,3,0
-Miscellaneous,12,1,5,2,6,0
-Linear algebra,10,2,5,4,7,0
-Gaming,8,2,5,8,26,0
+Miscellaneous,12,2,5,4,6,0
+Linear algebra,10,4,6,12,7,0
+Gaming,8,3,5,10,26,0
 Language,8,0,0,0,0,0
 Set theory,7,2,2,3,0,0
 Capital budgeting,5,5,5,17,0,0
 Health,5,5,5,23,1,0
 Engineering,4,4,4,26,1,0
-Actuarial,2,0,0,0,0,0
+Actuarial,2,1,1,2,0,0
 Biology,2,2,2,3,0,0
