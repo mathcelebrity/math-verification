@@ -1,0 +1,28 @@
+subject,active_calculators,answer_checked_calculators,any_test_calculators,answer_checked_problems,unchanged_problems,not_passed
+Basic math,86,18,70,29,171,0
+Statistics,75,10,27,16,47,0
+Geometry,67,13,35,478,50,0
+Finance,62,3,10,8,41,0
+Pre-algebra,55,18,42,893,163,0
+Discrete math,49,11,39,42,77,0
+Algebra,46,15,35,26,103,0
+Other,46,8,28,913,64,0
+Word problems,41,6,25,12,45,0
+Pre-calculus,29,5,24,62,79,0
+Physics,23,3,14,3,35,0
+Calculus,21,2,16,2,45,0
+Conversions,20,9,18,758,89,0
+Trigonometry,20,5,16,2254,39,0
+Economics,17,1,7,2,7,0
+Chemistry,16,2,16,3,46,0
+Accounting,12,0,2,0,3,0
+Miscellaneous,12,1,5,2,6,0
+Linear algebra,10,2,5,4,7,0
+Gaming,8,2,5,8,26,0
+Language,8,0,0,0,0,0
+Set theory,7,2,2,3,0,0
+Capital budgeting,5,0,0,0,0,0
+Health,5,0,1,0,1,0
+Engineering,4,0,1,0,1,0
+Actuarial,2,0,0,0,0,0
+Biology,2,1,1,1,0,0

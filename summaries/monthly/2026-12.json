@@ -1,0 +1,18 @@
+{
+ "period": "2026-12",
+ "state": "open",
+ "full_runs": 1,
+ "passed_runs": 1,
+ "not_passed_runs": 0,
+ "planned_checks": 6664,
+ "passed_checks": 6664,
+ "calculators_answer_checked_first": 137,
+ "calculators_answer_checked_last": 137,
+ "benchmarks": 1,
+ "runs": [
+  "e98f9577-2178-4ce8-b92b-c7d6d6bc3dc5"
+ ],
+ "benchmark_runs": [
+  "6f34a7c6-54d7-44f4-8f29-449cde024b02"
+ ]
+}

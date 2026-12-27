@@ -1,0 +1,2075 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Regression report",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "report_type",
+  "run_id",
+  "release_id",
+  "suite_version",
+  "suite_manifest_sha256",
+  "suite_approval",
+  "scope",
+  "environment",
+  "status",
+  "started_at",
+  "finished_at",
+  "counts",
+  "problems",
+  "assertions",
+  "coverage",
+  "timing_appendix",
+  "audit_type",
+  "methodology_url",
+  "limitations"
+ ],
+ "properties": {
+  "schema_version": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "report_type": {
+   "type": "string"
+  },
+  "run_id": {
+   "type": "string"
+  },
+  "release_id": {
+   "type": "string"
+  },
+  "suite_version": {
+   "type": "string"
+  },
+  "suite_manifest_sha256": {
+   "type": "string"
+  },
+  "suite_approval": {
+   "type": "string"
+  },
+  "scope": {
+   "type": "string"
+  },
+  "environment": {
+   "type": "string"
+  },
+  "status": {
+   "type": "string"
+  },
+  "started_at": {
+   "type": "string"
+  },
+  "finished_at": {
+   "type": "string"
+  },
+  "counts": {
+   "type": "object",
+   "required": [
+    "planned",
+    "errors",
+    "failed",
+    "missing",
+    "passed",
+    "skipped"
+   ],
+   "properties": {
+    "planned": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "errors": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "failed": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "missing": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "passed": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "skipped": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   }
+  },
+  "problems": {
+   "type": "object",
+   "required": [
+    "answer_checked",
+    "unchanged_only",
+    "answer_checked_in_8_largest_calculators"
+   ],
+   "properties": {
+    "answer_checked": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "unchanged_only": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "answer_checked_in_8_largest_calculators": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   }
+  },
+  "assertions": {
+   "type": "object",
+   "required": [
+    "recognition",
+    "calculator",
+    "landing_url",
+    "pattern",
+    "answer",
+    "unchanged",
+    "steps"
+   ],
+   "properties": {
+    "recognition": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "calculator": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "landing_url": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "pattern": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "answer": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "unchanged": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "steps": {
+     "type": "object",
+     "required": [
+      "required",
+      "passed",
+      "failed",
+      "errors",
+      "not_applicable"
+     ],
+     "properties": {
+      "required": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "failed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "errors": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "not_applicable": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "coverage": {
+   "type": "object",
+   "required": [
+    "calculators",
+    "patterns",
+    "by_subject"
+   ],
+   "properties": {
+    "calculators": {
+     "type": "object",
+     "required": [
+      "active",
+      "answer_checked",
+      "any_test"
+     ],
+     "properties": {
+      "active": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "answer_checked": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "any_test": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "patterns": {
+     "type": "object",
+     "required": [
+      "active",
+      "tested",
+      "all_passed"
+     ],
+     "properties": {
+      "active": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "tested": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "all_passed": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "by_subject": {
+     "type": "object",
+     "required": [
+      "basic",
+      "stats",
+      "geometry",
+      "finance",
+      "prealgebra",
+      "discrete",
+      "algebra",
+      "other",
+      "wordprob",
+      "precalculus",
+      "physics",
+      "calculus",
+      "convert",
+      "trig",
+      "econ",
+      "chemistry",
+      "accounting",
+      "misc",
+      "linear",
+      "gaming",
+      "language",
+      "settheory",
+      "capital",
+      "health",
+      "engine",
+      "actuary",
+      "biology"
+     ],
+     "properties": {
+      "basic": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "stats": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "geometry": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "finance": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "prealgebra": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "discrete": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "algebra": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "other": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "wordprob": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "precalculus": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "physics": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "calculus": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "convert": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "trig": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "econ": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "chemistry": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "accounting": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "misc": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "linear": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "gaming": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "language": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "settheory": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "capital": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "health": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "engine": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "actuary": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      },
+      "biology": {
+       "type": "object",
+       "required": [
+        "subject",
+        "active_calculators",
+        "answer_checked_calculators",
+        "any_test_calculators",
+        "answer_checked_problems",
+        "unchanged_problems",
+        "not_passed"
+       ],
+       "properties": {
+        "subject": {
+         "type": "string"
+        },
+        "active_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "any_test_calculators": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "answer_checked_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "unchanged_problems": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "not_passed": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "timing_appendix": {
+   "type": "object",
+   "required": [
+    "unit",
+    "metric",
+    "definition",
+    "timed_passing_cases",
+    "missing_timings",
+    "min",
+    "p50",
+    "mean",
+    "p95",
+    "p99",
+    "max",
+    "note"
+   ],
+   "properties": {
+    "unit": {
+     "type": "string"
+    },
+    "metric": {
+     "type": "string"
+    },
+    "definition": {
+     "type": "string"
+    },
+    "timed_passing_cases": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "missing_timings": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "min": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "p50": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "mean": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "p95": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "p99": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "max": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "audit_type": {
+   "type": "string"
+  },
+  "methodology_url": {
+   "type": "string"
+  },
+  "limitations": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

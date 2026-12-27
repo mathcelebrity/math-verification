@@ -1,0 +1,165 @@
+{
+ "run_id": "e98f9577-2178-4ce8-b92b-c7d6d6bc3dc5",
+ "examples": [
+  {
+   "problem": "2x=6",
+   "expected": "x = 3",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "x=3",
+   "page": "https://www.mathcelebrity.com/1unk.php?num=2x%3D6&pl=Solve",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "pass",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "|2x+4|=30",
+   "expected": "x = 13 or x = -17",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "x = 13 or x = -17",
+   "page": "https://www.mathcelebrity.com/1unk.php?num=%7C2x%2B4%7C%3D30&pl=Solve",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "pass",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "|x/2|<10",
+   "expected": "-20 < x < 20",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "-20 < x < 20",
+   "page": "https://www.mathcelebrity.com/1unk.php?num=%7Cx%2F2%7C%3C10&pl=Solve",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "pass",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "(4.2 x 10e5) x (2.1 x 10e6)",
+   "expected": "8.82 x 10^11",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "8.82 x 10^11",
+   "page": "https://www.mathcelebrity.com/scinot.php?num=%284.2x10e5%29x%282.1x10e6%29&pl=Simplify",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "n=10, p=0.4, x=3",
+   "expected": "0.215",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "P(X = 3) = 0.215",
+   "page": "https://www.mathcelebrity.com/binomial.php?k=3&n=10&p=0.4&pl=P%28X+%3D+k%29&t=",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "lcd of 20 and 25",
+   "expected": "100",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "LCM(20,25) is 100",
+   "page": "https://www.mathcelebrity.com/gcflcm.php?num1=20&num2=25&num3=&pl=LCM",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "polynomial zeros of 1,3,5",
+   "expected": "x^3 - 9x^2 + 23x - 15",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "x^3 - 9x^2 + 23x - 15",
+   "page": "https://www.mathcelebrity.com/expand.php?pl=Expand&term1=%28x-1%29%28x-3%29%28x-5%29",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "2(x+a) = 4b",
+   "expected": "x = 2b - a",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "x = 2b - a",
+   "page": "https://www.mathcelebrity.com/literalequation.php?num=2%28x%2Ba%29%3D4b&pl=Solve+Literal+Equation&var1=x",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "sqrt(2/16)+sqrt(98/9)",
+   "expected": "31√2/12",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "31√2/12",
+   "page": "https://www.mathcelebrity.com/radex.php?num=sqrt%282%2F16%29%2Bsqrt%2898%2F9%29&pl=Simplify+Radical+Expression",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  },
+  {
+   "problem": "find the hypotenuse of a right triangle that has legs of 4 inches and 5 inches",
+   "expected": "6.4031 inches",
+   "how_expected_was_found": "worked by hand",
+   "our_answer": "Hypotenuse = 6.4031242374328",
+   "page": "https://www.mathcelebrity.com/pythag.php?hypinput=&pl=Solve+Missing+Side&side1input=4&side2input=5",
+   "result": "pass",
+   "checks": {
+    "Answer checked": "pass",
+    "Right calculator": "pass",
+    "Right page address": "pass",
+    "Right PatternIQ rule": "not_applicable",
+    "Problem recognized": "pass",
+    "Calculation steps": "not_applicable"
+   }
+  }
+ ]
+}
