@@ -1,28 +1,28 @@
 {
  "schema_version": 1,
  "report_type": "regression",
- "run_id": "c30f0141-abdf-4b75-ad34-1bc6a57633c5",
- "release_id": "site-2026-12-27-7",
- "suite_version": "2026.12-7",
- "suite_manifest_sha256": "2620ca6c9d3deb33758511104d75a686975b607c4f9f797a7b5dd567624d03ff",
+ "run_id": "70ace6d9-f115-413d-aa2f-d097e4106afd",
+ "release_id": "site-2026-12-27-8",
+ "suite_version": "2026.12-8",
+ "suite_manifest_sha256": "21574cff2a6732b8b3389624024f60e235012d19242f9d014e45186007c7390c",
  "suite_approval": "approved",
  "scope": "full",
  "environment": "local copy of the released code",
  "status": "passed",
- "started_at": "2026-12-27T13:09:06Z",
- "finished_at": "2026-12-27T13:13:27Z",
+ "started_at": "2026-12-27T13:31:40Z",
+ "finished_at": "2026-12-27T13:36:16Z",
  "counts": {
-  "planned": 7556,
+  "planned": 7893,
   "errors": 0,
   "failed": 0,
   "missing": 0,
-  "passed": 7556,
+  "passed": 7893,
   "skipped": 0
  },
  "problems": {
-  "answer_checked": 6420,
+  "answer_checked": 6757,
   "unchanged_only": 1136,
-  "answer_checked_in_8_largest_calculators": 4757
+  "answer_checked_in_8_largest_calculators": 4763
  },
  "assertions": {
   "recognition": {
@@ -30,18 +30,18 @@
    "passed": 6620,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 936
+   "not_applicable": 1273
   },
   "calculator": {
-   "required": 7556,
-   "passed": 7556,
+   "required": 7893,
+   "passed": 7893,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
   },
   "landing_url": {
-   "required": 7556,
-   "passed": 7556,
+   "required": 7893,
+   "passed": 7893,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
@@ -51,11 +51,11 @@
    "passed": 5887,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 1669
+   "not_applicable": 2006
   },
   "answer": {
-   "required": 6420,
-   "passed": 6420,
+   "required": 6757,
+   "passed": 6757,
    "failed": 0,
    "errors": 0,
    "not_applicable": 1136
@@ -65,21 +65,21 @@
    "passed": 1136,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 6420
+   "not_applicable": 6757
   },
   "steps": {
    "required": 0,
    "passed": 0,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 7556
+   "not_applicable": 7893
   }
  },
  "coverage": {
   "calculators": {
    "active": 748,
-   "answer_checked": 359,
-   "any_test": 593
+   "answer_checked": 426,
+   "any_test": 608
   },
   "patterns": {
    "active": 1257,
@@ -90,9 +90,9 @@
    "basic": {
     "subject": "Basic math",
     "active_calculators": 86,
-    "answer_checked_calculators": 18,
+    "answer_checked_calculators": 19,
     "any_test_calculators": 70,
-    "answer_checked_problems": 29,
+    "answer_checked_problems": 31,
     "unchanged_problems": 171,
     "not_passed": 0
    },
@@ -101,7 +101,7 @@
     "active_calculators": 75,
     "answer_checked_calculators": 66,
     "any_test_calculators": 69,
-    "answer_checked_problems": 185,
+    "answer_checked_problems": 191,
     "unchanged_problems": 47,
     "not_passed": 0
    },
@@ -110,16 +110,16 @@
     "active_calculators": 67,
     "answer_checked_calculators": 53,
     "any_test_calculators": 54,
-    "answer_checked_problems": 651,
+    "answer_checked_problems": 721,
     "unchanged_problems": 41,
     "not_passed": 0
    },
    "finance": {
     "subject": "Finance",
     "active_calculators": 62,
-    "answer_checked_calculators": 55,
+    "answer_checked_calculators": 57,
     "any_test_calculators": 58,
-    "answer_checked_problems": 188,
+    "answer_checked_problems": 192,
     "unchanged_problems": 41,
     "not_passed": 0
    },
@@ -135,45 +135,45 @@
    "discrete": {
     "subject": "Discrete math",
     "active_calculators": 49,
-    "answer_checked_calculators": 11,
+    "answer_checked_calculators": 23,
     "any_test_calculators": 39,
-    "answer_checked_problems": 42,
+    "answer_checked_problems": 79,
     "unchanged_problems": 77,
     "not_passed": 0
    },
    "algebra": {
     "subject": "Algebra",
     "active_calculators": 46,
-    "answer_checked_calculators": 15,
-    "any_test_calculators": 35,
-    "answer_checked_problems": 26,
+    "answer_checked_calculators": 18,
+    "any_test_calculators": 36,
+    "answer_checked_problems": 59,
     "unchanged_problems": 103,
     "not_passed": 0
    },
    "other": {
     "subject": "Other",
     "active_calculators": 46,
-    "answer_checked_calculators": 8,
-    "any_test_calculators": 28,
-    "answer_checked_problems": 913,
+    "answer_checked_calculators": 14,
+    "any_test_calculators": 29,
+    "answer_checked_problems": 929,
     "unchanged_problems": 64,
     "not_passed": 0
    },
    "wordprob": {
     "subject": "Word problems",
     "active_calculators": 41,
-    "answer_checked_calculators": 6,
-    "any_test_calculators": 25,
-    "answer_checked_problems": 12,
+    "answer_checked_calculators": 32,
+    "any_test_calculators": 34,
+    "answer_checked_problems": 92,
     "unchanged_problems": 45,
     "not_passed": 0
    },
    "precalculus": {
     "subject": "Pre-calculus",
     "active_calculators": 29,
-    "answer_checked_calculators": 5,
-    "any_test_calculators": 24,
-    "answer_checked_problems": 62,
+    "answer_checked_calculators": 11,
+    "any_test_calculators": 26,
+    "answer_checked_problems": 74,
     "unchanged_problems": 79,
     "not_passed": 0
    },
@@ -182,7 +182,7 @@
     "active_calculators": 23,
     "answer_checked_calculators": 23,
     "any_test_calculators": 23,
-    "answer_checked_problems": 147,
+    "answer_checked_problems": 158,
     "unchanged_problems": 35,
     "not_passed": 0
    },
@@ -198,18 +198,18 @@
    "convert": {
     "subject": "Conversions",
     "active_calculators": 20,
-    "answer_checked_calculators": 9,
-    "any_test_calculators": 18,
-    "answer_checked_problems": 758,
+    "answer_checked_calculators": 14,
+    "any_test_calculators": 19,
+    "answer_checked_problems": 787,
     "unchanged_problems": 89,
     "not_passed": 0
    },
    "trig": {
     "subject": "Trigonometry",
     "active_calculators": 20,
-    "answer_checked_calculators": 5,
-    "any_test_calculators": 16,
-    "answer_checked_problems": 2254,
+    "answer_checked_calculators": 11,
+    "any_test_calculators": 17,
+    "answer_checked_problems": 2289,
     "unchanged_problems": 39,
     "not_passed": 0
    },
@@ -218,7 +218,7 @@
     "active_calculators": 17,
     "answer_checked_calculators": 16,
     "any_test_calculators": 16,
-    "answer_checked_problems": 72,
+    "answer_checked_problems": 74,
     "unchanged_problems": 7,
     "not_passed": 0
    },
@@ -336,14 +336,14 @@
   "unit": "microseconds",
   "metric": "calculator_page_elapsed_us",
   "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
-  "timed_passing_cases": 7556,
+  "timed_passing_cases": 7893,
   "missing_timings": 0,
-  "min": 6042,
-  "p50": 16452,
-  "mean": 23616,
-  "p95": 61471,
-  "p99": 129276,
-  "max": 442203,
+  "min": 6564,
+  "p50": 16886,
+  "mean": 25323,
+  "p95": 68324,
+  "p99": 151442,
+  "max": 1768677,
   "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
  },
  "audit_type": "internal_automated_regression",

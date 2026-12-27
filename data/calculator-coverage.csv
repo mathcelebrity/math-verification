@@ -1,19 +1,19 @@
 subject,active_calculators,answer_checked_calculators,any_test_calculators,answer_checked_problems,unchanged_problems,not_passed
-Basic math,86,18,70,29,171,0
-Statistics,75,66,69,185,47,0
-Geometry,67,53,54,651,41,0
-Finance,62,55,58,188,41,0
+Basic math,86,19,70,31,171,0
+Statistics,75,66,69,191,47,0
+Geometry,67,53,54,721,41,0
+Finance,62,57,58,192,41,0
 Pre-algebra,55,18,42,893,163,0
-Discrete math,49,11,39,42,77,0
-Algebra,46,15,35,26,103,0
-Other,46,8,28,913,64,0
-Word problems,41,6,25,12,45,0
-Pre-calculus,29,5,24,62,79,0
-Physics,23,23,23,147,35,0
+Discrete math,49,23,39,79,77,0
+Algebra,46,18,36,59,103,0
+Other,46,14,29,929,64,0
+Word problems,41,32,34,92,45,0
+Pre-calculus,29,11,26,74,79,0
+Physics,23,23,23,158,35,0
 Calculus,21,2,16,2,45,0
-Conversions,20,9,18,758,89,0
-Trigonometry,20,5,16,2254,39,0
-Economics,17,16,16,72,7,0
+Conversions,20,14,19,787,89,0
+Trigonometry,20,11,17,2289,39,0
+Economics,17,16,16,74,7,0
 Chemistry,16,15,16,74,46,0
 Accounting,12,11,11,26,3,0
 Miscellaneous,12,1,5,2,6,0
