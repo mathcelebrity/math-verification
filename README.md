@@ -44,6 +44,6 @@ For programs: [`latest-results.json`](latest-results.json) and [`benchmarks/late
 
 Use the details in [CITATION.cff](CITATION.cff), and add the one report that you used. The latest results change with every test, so link to a dated report at a fixed commit:
 
-> MathCelebrity. *Mathematical Verification and Performance Benchmark Data*. Report RUN_ID, DATE, test list LIST, release RELEASE. https://github.com/mathcelebrity/math-verification/blob/COMMIT/reports/…
+> MathCelebrity LLC. *Mathematical Verification and Performance Benchmark Data*. Report RUN_ID, DATE, test list LIST, release RELEASE. https://github.com/mathcelebrity/math-verification/blob/COMMIT/reports/…
 
 The run ID, date, test list and release are at the top of each report. To get the address with the commit, open the report on GitHub and press the `y` key. The results on our site: [mathcelebrity.com/verification.php](https://www.mathcelebrity.com/verification.php).
