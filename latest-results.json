@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
  "report_type": "regression",
- "run_id": "0de86647-a962-43c1-83c0-5744b79fda97",
- "release_id": "site-2026-12-27-1",
- "suite_version": "2026.12-1",
- "suite_manifest_sha256": "12c0d40380487ecb50984357cac114fe5cda9d2ff795f674ffdaf934a7700ce1",
+ "run_id": "ea96c1be-0874-4503-881c-821540cb878f",
+ "release_id": "site-2026-12-27-2",
+ "suite_version": "2026.12-4",
+ "suite_manifest_sha256": "87a1ef00e4b394e351da7b78f63eb40b45981b349558afe05b093bffd80fb598",
  "suite_approval": "approved",
  "scope": "full",
  "environment": "local copy of the released code",
  "status": "passed",
- "started_at": "2026-12-27T05:33:30Z",
- "finished_at": "2026-12-27T05:36:19Z",
+ "started_at": "2026-12-27T06:21:42Z",
+ "finished_at": "2026-12-27T06:24:45Z",
  "counts": {
-  "planned": 6664,
+  "planned": 7039,
   "errors": 0,
   "failed": 0,
   "missing": 0,
-  "passed": 6664,
+  "passed": 7039,
   "skipped": 0
  },
  "problems": {
-  "answer_checked": 5519,
+  "answer_checked": 5894,
   "unchanged_only": 1145,
   "answer_checked_in_8_largest_calculators": 4757
  },
@@ -30,18 +30,18 @@
    "passed": 6620,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 44
+   "not_applicable": 419
   },
   "calculator": {
-   "required": 6664,
-   "passed": 6664,
+   "required": 7039,
+   "passed": 7039,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
   },
   "landing_url": {
-   "required": 6664,
-   "passed": 6664,
+   "required": 7039,
+   "passed": 7039,
    "failed": 0,
    "errors": 0,
    "not_applicable": 0
@@ -51,11 +51,11 @@
    "passed": 5887,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 777
+   "not_applicable": 1152
   },
   "answer": {
-   "required": 5519,
-   "passed": 5519,
+   "required": 5894,
+   "passed": 5894,
    "failed": 0,
    "errors": 0,
    "not_applicable": 1145
@@ -65,21 +65,21 @@
    "passed": 1145,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 5519
+   "not_applicable": 5894
   },
   "steps": {
    "required": 0,
    "passed": 0,
    "failed": 0,
    "errors": 0,
-   "not_applicable": 6664
+   "not_applicable": 7039
   }
  },
  "coverage": {
   "calculators": {
    "active": 748,
-   "answer_checked": 137,
-   "any_test": 444
+   "answer_checked": 256,
+   "any_test": 543
   },
   "patterns": {
    "active": 1257,
@@ -99,9 +99,9 @@
    "stats": {
     "subject": "Statistics",
     "active_calculators": 75,
-    "answer_checked_calculators": 10,
-    "any_test_calculators": 27,
-    "answer_checked_problems": 16,
+    "answer_checked_calculators": 66,
+    "any_test_calculators": 69,
+    "answer_checked_problems": 185,
     "unchanged_problems": 47,
     "not_passed": 0
    },
@@ -117,9 +117,9 @@
    "finance": {
     "subject": "Finance",
     "active_calculators": 62,
-    "answer_checked_calculators": 3,
-    "any_test_calculators": 10,
-    "answer_checked_problems": 8,
+    "answer_checked_calculators": 55,
+    "any_test_calculators": 58,
+    "answer_checked_problems": 188,
     "unchanged_problems": 41,
     "not_passed": 0
    },
@@ -234,9 +234,9 @@
    "accounting": {
     "subject": "Accounting",
     "active_calculators": 12,
-    "answer_checked_calculators": 0,
-    "any_test_calculators": 2,
-    "answer_checked_problems": 0,
+    "answer_checked_calculators": 11,
+    "any_test_calculators": 11,
+    "answer_checked_problems": 26,
     "unchanged_problems": 3,
     "not_passed": 0
    },
@@ -336,14 +336,14 @@
   "unit": "microseconds",
   "metric": "calculator_page_elapsed_us",
   "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
-  "timed_passing_cases": 6664,
+  "timed_passing_cases": 7039,
   "missing_timings": 0,
-  "min": 5805,
-  "p50": 13158,
-  "mean": 16378,
-  "p95": 32280,
-  "p99": 82309,
-  "max": 282238,
+  "min": 6080,
+  "p50": 12972,
+  "mean": 17504,
+  "p95": 42191,
+  "p99": 100132,
+  "max": 686028,
   "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
  },
  "audit_type": "internal_automated_regression",

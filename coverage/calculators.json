@@ -1,9 +1,9 @@
 {
- "run_id": "0de86647-a962-43c1-83c0-5744b79fda97",
+ "run_id": "ea96c1be-0874-4503-881c-821540cb878f",
  "counted": "calculators on the website, without practice exams and summaries",
  "active": 748,
- "answer_checked": 137,
- "any_test": 444,
+ "answer_checked": 256,
+ "any_test": 543,
  "by_subject": {
   "basic": {
    "subject": "Basic math",
@@ -17,9 +17,9 @@
   "stats": {
    "subject": "Statistics",
    "active_calculators": 75,
-   "answer_checked_calculators": 10,
-   "any_test_calculators": 27,
-   "answer_checked_problems": 16,
+   "answer_checked_calculators": 66,
+   "any_test_calculators": 69,
+   "answer_checked_problems": 185,
    "unchanged_problems": 47,
    "not_passed": 0
   },
@@ -35,9 +35,9 @@
   "finance": {
    "subject": "Finance",
    "active_calculators": 62,
-   "answer_checked_calculators": 3,
-   "any_test_calculators": 10,
-   "answer_checked_problems": 8,
+   "answer_checked_calculators": 55,
+   "any_test_calculators": 58,
+   "answer_checked_problems": 188,
    "unchanged_problems": 41,
    "not_passed": 0
   },
@@ -152,9 +152,9 @@
   "accounting": {
    "subject": "Accounting",
    "active_calculators": 12,
-   "answer_checked_calculators": 0,
-   "any_test_calculators": 2,
-   "answer_checked_problems": 0,
+   "answer_checked_calculators": 11,
+   "any_test_calculators": 11,
+   "answer_checked_problems": 26,
    "unchanged_problems": 3,
    "not_passed": 0
   },
