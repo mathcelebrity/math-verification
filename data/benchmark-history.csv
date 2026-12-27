@@ -1,2 +1,3 @@
 benchmark_run_id,finished_at,release,suite,timing_profile,planned_cases,measured_cases,p50_us,mean_us,p95_us,p99_us,status
 6f34a7c6-54d7-44f4-8f29-449cde024b02,2026-12-27T04:29:33Z,site-2026-12-26-1,2026.12-1,e18cb1faba42,137,137,19604,20303,22400,51882,passed
+9c46b86c-40ec-430f-b908-9bba99a4760b,2026-12-27T05:37:40Z,site-2026-12-27-1,2026.12-1,e18cb1faba42,137,137,19348,19982,23064,43912,passed
