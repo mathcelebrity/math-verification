@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "9c3f4acf-6808-44fd-b4dc-8c268ec509ac",
+ "benchmark_run_id": "a9724906-bba0-4e3d-a9b3-deeef0222b03",
  "unit": "microseconds",
  "by_subject": {
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 22524,
+   "p95": 22524
+  },
   "linear": {
    "subject": "Linear algebra",
    "cases": 2,
-   "p50": 25489,
-   "p95": 34088
-  },
-  "chemistry": {
-   "subject": "Chemistry",
-   "cases": 1,
-   "p50": 23896,
-   "p95": 23896
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 21824,
-   "p95": 24262
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 21502,
-   "p95": 43356
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 21104,
-   "p95": 24484
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 21094,
-   "p95": 25541
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21059,
-   "p95": 25222
-  },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 20994,
-   "p95": 21596
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 20958,
-   "p95": 23036
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 20866,
-   "p95": 23648
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 6,
-   "p50": 20836,
-   "p95": 23526
+   "p50": 22342,
+   "p95": 28014
   },
   "econ": {
    "subject": "Economics",
    "cases": 1,
-   "p50": 20742,
-   "p95": 20742
-  },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 20484,
-   "p95": 20484
-  },
-  "physics": {
-   "subject": "Physics",
-   "cases": 3,
-   "p50": 20440,
-   "p95": 21974
+   "p50": 21866,
+   "p95": 21866
   },
   "precalculus": {
    "subject": "Pre-calculus",
    "cases": 5,
-   "p50": 20338,
-   "p95": 23035
+   "p50": 21646,
+   "p95": 26166
   },
-  "calculus": {
-   "subject": "Calculus",
+  "biology": {
+   "subject": "Biology",
    "cases": 1,
-   "p50": 20192,
-   "p95": 20192
+   "p50": 21526,
+   "p95": 21526
   },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 20120,
-   "p95": 23734
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 17,
-   "p50": 20084,
-   "p95": 23272
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 20064,
-   "p95": 23128
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 20685,
+   "p95": 20749
   },
   "finance": {
    "subject": "Finance",
    "cases": 3,
-   "p50": 19696,
-   "p95": 20448
+   "p50": 20600,
+   "p95": 21246
   },
-  "misc": {
-   "subject": "Miscellaneous",
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 20432,
+   "p95": 21815
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 20334,
+   "p95": 22674
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 20172,
+   "p95": 24074
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 20026,
+   "p95": 22079
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 6,
+   "p50": 20014,
+   "p95": 21714
+  },
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 19863,
+   "p95": 62584
+  },
+  "calculus": {
+   "subject": "Calculus",
    "cases": 1,
-   "p50": 18867,
-   "p95": 18867
+   "p50": 19849,
+   "p95": 19849
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 19818,
+   "p95": 27396
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 17,
+   "p50": 19652,
+   "p95": 22018
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 19538,
+   "p95": 30740
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 19373,
+   "p95": 20419
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 19332,
+   "p95": 23911
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 19098,
+   "p95": 19098
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 18810,
+   "p95": 19933
   }
  }
 }
