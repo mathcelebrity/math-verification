@@ -5,6 +5,7 @@ type: dataset
 authors:
   - name: "MathCelebrity LLC"
 url: "https://www.mathcelebrity.com/verification.php"
+license: CC-BY-4.0
 repository: "https://github.com/mathcelebrity/math-verification"
 abstract: "Published first-party mathematical regression results, coverage summaries, methodology and performance measurements. They are not an independent certification."
 keywords:

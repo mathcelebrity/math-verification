@@ -47,3 +47,9 @@ Use the details in [CITATION.cff](CITATION.cff), and add the one report that you
 > MathCelebrity LLC. *Mathematical Verification and Performance Benchmark Data*. Report RUN_ID, DATE, test list LIST, release RELEASE. https://github.com/mathcelebrity/math-verification/blob/COMMIT/reports/…
 
 The run ID, date, test list and release are at the top of each report. To get the address with the commit, open the report on GitHub and press the `y` key. The results on our site: [mathcelebrity.com/verification.php](https://www.mathcelebrity.com/verification.php).
+
+## License
+
+The reports, data, charts and documents in this repository are © 2026 MathCelebrity LLC and licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and adapt them, also commercially, if you credit MathCelebrity LLC, link to the license and say whether you made changes.
+
+The license does not cover the MathCelebrity calculators, website or API, the [PatternIQ™ specification](https://github.com/mathcelebrity/patterniq), or the MathCelebrity® and PatternIQ™ names and logos.
