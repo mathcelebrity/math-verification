@@ -1,24 +1,24 @@
 # Regression verification report
 
-**✅ Passed** · 9,911 passed of 9,911 planned · finished 2026-12-28T18:02:49Z
+**✅ Passed** · 10,034 passed of 10,034 planned · finished 2026-12-28T18:15:49Z
 
 | | |
 |---|---|
-| Release tested | site-2026-12-28-32 |
-| Test list | 2026.12-29 (approved by the owner) |
+| Release tested | site-2026-12-28-33 |
+| Test list | 2026.12-30 (approved by the owner) |
 | Scope and place | Full list, local copy of the released code |
 | Failed / errors / skipped / missing | 0 / 0 / 0 / 0 |
-| Run | `63422421-c470-488f-a83f-0a976a966aea` |
+| Run | `81d5dad9-fa93-406b-a785-ad7642c2d268` |
 
 ## What was checked
 
 | Check | Required | Passed | Failed | Errors |
 |---|---|---|---|---|
 | Problem recognized | 6,624 | 6,624 | 0 | 0 |
-| Right calculator | 9,911 | 9,911 | 0 | 0 |
-| Right page address | 9,911 | 9,911 | 0 | 0 |
+| Right calculator | 10,034 | 10,034 | 0 | 0 |
+| Right page address | 10,034 | 10,034 | 0 | 0 |
 | Right PatternIQ rule | 5,887 | 5,887 | 0 | 0 |
-| Answer checked | 8,777 | 8,777 | 0 | 0 |
+| Answer checked | 8,900 | 8,900 | 0 | 0 |
 | Answer unchanged | 1,134 | 1,134 | 0 | 0 |
 | Calculation steps | N/A | N/A | N/A | N/A |
 
@@ -28,32 +28,32 @@
 
 - Calculators with answer-checked problems: **680 of 748**. With any test: 686 of 748.
 - PatternIQ™ rules used by the tests: **408 of 1,257**.
-- 4,765 of the 8,777 answer-checked problems belong to the eight largest calculators.
+- 4,765 of the 8,900 answer-checked problems belong to the eight largest calculators.
 
 | Subject | Calculators | With checked answers | With any test | Checked problems | Unchanged problems | Not passed |
 |---|---|---|---|---|---|---|
-| Basic math | 86 | 81 | 83 | 404 | 171 | 0 |
-| Statistics | 75 | 71 | 71 | 324 | 47 | 0 |
-| Geometry | 67 | 55 | 55 | 751 | 41 | 0 |
-| Finance | 62 | 58 | 59 | 279 | 41 | 0 |
-| Pre-algebra | 55 | 47 | 47 | 1,077 | 163 | 0 |
-| Discrete math | 49 | 47 | 47 | 266 | 77 | 0 |
-| Algebra | 46 | 43 | 44 | 255 | 103 | 0 |
-| Other | 46 | 41 | 42 | 1,079 | 64 | 0 |
-| Word problems | 41 | 41 | 41 | 197 | 44 | 0 |
-| Pre-calculus | 29 | 29 | 29 | 222 | 79 | 0 |
-| Physics | 23 | 23 | 23 | 168 | 35 | 0 |
-| Calculus | 21 | 17 | 17 | 80 | 45 | 0 |
-| Conversions | 20 | 20 | 20 | 831 | 89 | 0 |
+| Basic math | 86 | 81 | 83 | 409 | 171 | 0 |
+| Statistics | 75 | 71 | 71 | 336 | 47 | 0 |
+| Geometry | 67 | 55 | 55 | 754 | 41 | 0 |
+| Finance | 62 | 58 | 59 | 287 | 41 | 0 |
+| Pre-algebra | 55 | 47 | 47 | 1,086 | 163 | 0 |
+| Discrete math | 49 | 47 | 47 | 271 | 77 | 0 |
+| Algebra | 46 | 43 | 44 | 275 | 103 | 0 |
+| Other | 46 | 41 | 42 | 1,082 | 64 | 0 |
+| Word problems | 41 | 41 | 41 | 216 | 44 | 0 |
+| Pre-calculus | 29 | 29 | 29 | 229 | 79 | 0 |
+| Physics | 23 | 23 | 23 | 170 | 35 | 0 |
+| Calculus | 21 | 17 | 17 | 97 | 45 | 0 |
+| Conversions | 20 | 20 | 20 | 839 | 89 | 0 |
 | Trigonometry | 20 | 18 | 18 | 2,337 | 39 | 0 |
 | Economics | 17 | 17 | 17 | 91 | 7 | 0 |
 | Chemistry | 16 | 16 | 16 | 101 | 46 | 0 |
-| Accounting | 12 | 11 | 11 | 44 | 3 | 0 |
+| Accounting | 12 | 11 | 11 | 46 | 3 | 0 |
 | Miscellaneous | 12 | 4 | 5 | 17 | 6 | 0 |
 | Linear algebra | 10 | 10 | 10 | 69 | 7 | 0 |
 | Gaming | 8 | 7 | 7 | 32 | 25 | 0 |
 | Language | 8 | 1 | 1 | 34 | 0 | 0 |
-| Set theory | 7 | 5 | 5 | 24 | 0 | 0 |
+| Set theory | 7 | 5 | 5 | 27 | 0 | 0 |
 | Capital budgeting | 5 | 5 | 5 | 28 | 0 | 0 |
 | Health | 5 | 5 | 5 | 27 | 1 | 0 |
 | Engineering | 4 | 4 | 4 | 26 | 1 | 0 |
@@ -64,7 +64,7 @@
 
 These times come from the correctness run. They are not benchmark results: see the [speed benchmark](benchmarks/latest.md).
 
-Median 18,540 µs, 95th percentile 67,178 µs, 99th percentile 129,408 µs, 9,911 timed problems. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
+Median 19,456 µs, 95th percentile 65,102 µs, 99th percentile 135,436 µs, 10,034 timed problems. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
 
 ## Limits
 
