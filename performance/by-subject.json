@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "6fc48c41-f646-43ae-b0c0-9578b55b99ab",
+ "benchmark_run_id": "61908b2c-21ae-437a-acee-6854221e3ac8",
  "unit": "microseconds",
  "by_subject": {
   "misc": {
    "subject": "Miscellaneous",
    "cases": 1,
-   "p50": 24804,
-   "p95": 24804
-  },
-  "linear": {
-   "subject": "Linear algebra",
-   "cases": 2,
-   "p50": 24566,
-   "p95": 29898
-  },
-  "physics": {
-   "subject": "Physics",
-   "cases": 3,
-   "p50": 24156,
-   "p95": 26136
+   "p50": 21924,
+   "p95": 21924
   },
   "stats": {
    "subject": "Statistics",
    "cases": 10,
-   "p50": 23566,
-   "p95": 81680
+   "p50": 21638,
+   "p95": 63738
   },
-  "calculus": {
-   "subject": "Calculus",
-   "cases": 1,
-   "p50": 22712,
-   "p95": 22712
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 21351,
+   "p95": 21671
   },
   "trig": {
    "subject": "Trigonometry",
    "cases": 5,
-   "p50": 22584,
-   "p95": 24318
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 22411,
-   "p95": 24024
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 22146,
-   "p95": 27043
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 22051,
-   "p95": 26558
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 21848,
-   "p95": 27100
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 21626,
-   "p95": 30054
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21543,
-   "p95": 31216
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 21354,
-   "p95": 23888
-  },
-  "finance": {
-   "subject": "Finance",
-   "cases": 3,
-   "p50": 21343,
-   "p95": 23934
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 21278,
-   "p95": 23466
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21006,
-   "p95": 23429
-  },
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 20876,
-   "p95": 20876
-  },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 20545,
-   "p95": 23120
+   "p50": 21149,
+   "p95": 22042
   },
   "chemistry": {
    "subject": "Chemistry",
    "cases": 1,
-   "p50": 19755,
-   "p95": 19755
+   "p50": 20994,
+   "p95": 20994
   },
-  "settheory": {
-   "subject": "Set theory",
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 20561,
+   "p95": 25382
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 20533,
+   "p95": 22080
+  },
+  "linear": {
+   "subject": "Linear algebra",
    "cases": 2,
-   "p50": 19434,
-   "p95": 20986
+   "p50": 20414,
+   "p95": 26398
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 20378,
+   "p95": 22188
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 20292,
+   "p95": 21918
+  },
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 20284,
+   "p95": 21581
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 20281,
+   "p95": 24237
+  },
+  "calculus": {
+   "subject": "Calculus",
+   "cases": 1,
+   "p50": 20256,
+   "p95": 20256
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 20219,
+   "p95": 30032
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 20210,
+   "p95": 21690
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 19976,
+   "p95": 25944
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 19623,
+   "p95": 20952
   },
   "biology": {
    "subject": "Biology",
    "cases": 1,
-   "p50": 19407,
-   "p95": 19407
+   "p50": 19623,
+   "p95": 19623
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 18834,
+   "p95": 18834
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 18272,
+   "p95": 25754
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 17744,
+   "p95": 19442
   }
  }
 }
