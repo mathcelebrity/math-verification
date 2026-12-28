@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "28d3693d-135f-4479-9464-cbc5ba0415db",
+ "benchmark_run_id": "6fc48c41-f646-43ae-b0c0-9578b55b99ab",
  "unit": "microseconds",
  "by_subject": {
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 23066,
-   "p95": 23066
-  },
   "misc": {
    "subject": "Miscellaneous",
    "cases": 1,
-   "p50": 22204,
-   "p95": 22204
-  },
-  "calculus": {
-   "subject": "Calculus",
-   "cases": 1,
-   "p50": 22087,
-   "p95": 22087
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 22086,
-   "p95": 24344
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21594,
-   "p95": 38674
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 21553,
-   "p95": 23410
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 21494,
-   "p95": 24642
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21207,
-   "p95": 25138
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 21150,
-   "p95": 86320
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 21124,
-   "p95": 25702
-  },
-  "physics": {
-   "subject": "Physics",
-   "cases": 3,
-   "p50": 20895,
-   "p95": 21212
-  },
-  "chemistry": {
-   "subject": "Chemistry",
-   "cases": 1,
-   "p50": 20635,
-   "p95": 20635
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 20598,
-   "p95": 21984
+   "p50": 24804,
+   "p95": 24804
   },
   "linear": {
    "subject": "Linear algebra",
    "cases": 2,
-   "p50": 20510,
-   "p95": 28172
+   "p50": 24566,
+   "p95": 29898
   },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 20291,
-   "p95": 25963
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 24156,
+   "p95": 26136
   },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 20282,
-   "p95": 23354
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 23566,
+   "p95": 81680
   },
-  "biology": {
-   "subject": "Biology",
+  "calculus": {
+   "subject": "Calculus",
    "cases": 1,
-   "p50": 20212,
-   "p95": 20212
+   "p50": 22712,
+   "p95": 22712
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 22584,
+   "p95": 24318
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 22411,
+   "p95": 24024
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 22146,
+   "p95": 27043
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 22051,
+   "p95": 26558
   },
   "basic": {
    "subject": "Basic math",
    "cases": 18,
-   "p50": 20106,
-   "p95": 28162
+   "p50": 21848,
+   "p95": 27100
   },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 19506,
-   "p95": 20540
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 21626,
+   "p95": 30054
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 21543,
+   "p95": 31216
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 21354,
+   "p95": 23888
   },
   "finance": {
    "subject": "Finance",
    "cases": 3,
-   "p50": 19418,
-   "p95": 20310
+   "p50": 21343,
+   "p95": 23934
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 21278,
+   "p95": 23466
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 21006,
+   "p95": 23429
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 20876,
+   "p95": 20876
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 20545,
+   "p95": 23120
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 19755,
+   "p95": 19755
   },
   "settheory": {
    "subject": "Set theory",
    "cases": 2,
-   "p50": 19373,
-   "p95": 20409
+   "p50": 19434,
+   "p95": 20986
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 19407,
+   "p95": 19407
   }
  }
 }
