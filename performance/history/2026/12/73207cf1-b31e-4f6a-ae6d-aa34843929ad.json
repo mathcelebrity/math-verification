@@ -1,0 +1,16 @@
+{
+ "run_id": "73207cf1-b31e-4f6a-ae6d-aa34843929ad",
+ "finished_at": "2026-12-29T17:54:18Z",
+ "unit": "microseconds",
+ "metric": "calculator_page_elapsed_us",
+ "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
+ "timed_passing_cases": 10191,
+ "missing_timings": 0,
+ "min": 7196,
+ "p50": 18035,
+ "mean": 23356,
+ "p95": 43849,
+ "p99": 151630,
+ "max": 441550,
+ "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
+}
