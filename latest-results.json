@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "report_type": "regression",
- "run_id": "396bbd3c-1495-4f77-90f5-4de56caed95c",
- "release_id": "site-2026-12-29-6",
- "suite_version": "2026.12-32",
- "suite_manifest_sha256": "bc835ec856560ec150ff3a69e9f615ca15d3280da3708d4ded96129cb0c4f070",
+ "run_id": "f9ccad15-c01a-4eea-8a9e-8a667368f204",
+ "release_id": "site-2026-12-29-7",
+ "suite_version": "2026.12-33",
+ "suite_manifest_sha256": "319834746a8f8436a364b9986fbbf74097ac3e2f8d194089a1833928e8f95ab6",
  "suite_approval": "approved",
  "scope": "full",
  "environment": "local copy of the released code",
  "status": "passed",
- "started_at": "2026-12-29T18:06:51Z",
- "finished_at": "2026-12-29T18:11:11Z",
+ "started_at": "2026-12-29T18:16:23Z",
+ "finished_at": "2026-12-29T18:21:07Z",
  "counts": {
   "planned": 10194,
   "errors": 0,
@@ -83,8 +83,8 @@
   },
   "patterns": {
    "active": 1257,
-   "tested": 408,
-   "all_passed": 408
+   "tested": 409,
+   "all_passed": 409
   },
   "by_subject": {
    "basic": {
@@ -129,7 +129,7 @@
     "answer_checked_calculators": 47,
     "any_test_calculators": 47,
     "answer_checked_problems": 1108,
-    "unchanged_problems": 163,
+    "unchanged_problems": 162,
     "not_passed": 0
    },
    "discrete": {
@@ -156,7 +156,7 @@
     "answer_checked_calculators": 41,
     "any_test_calculators": 42,
     "answer_checked_problems": 1099,
-    "unchanged_problems": 64,
+    "unchanged_problems": 63,
     "not_passed": 0
    },
    "wordprob": {
@@ -183,7 +183,7 @@
     "answer_checked_calculators": 23,
     "any_test_calculators": 23,
     "answer_checked_problems": 170,
-    "unchanged_problems": 35,
+    "unchanged_problems": 34,
     "not_passed": 0
    },
    "calculus": {
@@ -201,7 +201,7 @@
     "answer_checked_calculators": 20,
     "any_test_calculators": 20,
     "answer_checked_problems": 851,
-    "unchanged_problems": 89,
+    "unchanged_problems": 91,
     "not_passed": 0
    },
    "trig": {
@@ -219,7 +219,7 @@
     "answer_checked_calculators": 17,
     "any_test_calculators": 17,
     "answer_checked_problems": 93,
-    "unchanged_problems": 7,
+    "unchanged_problems": 8,
     "not_passed": 0
    },
    "chemistry": {
@@ -338,12 +338,12 @@
   "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
   "timed_passing_cases": 10194,
   "missing_timings": 0,
-  "min": 6903,
-  "p50": 17800,
-  "mean": 22223,
-  "p95": 41256,
-  "p99": 129991,
-  "max": 323645,
+  "min": 7475,
+  "p50": 19303,
+  "mean": 24460,
+  "p95": 49908,
+  "p99": 132664,
+  "max": 343292,
   "note": "Several tests run side by side here, so these times are only a guide. The benchmark report has the controlled times."
  },
  "audit_type": "internal_automated_regression",

@@ -1,5 +1,5 @@
 {
- "run_id": "396bbd3c-1495-4f77-90f5-4de56caed95c",
+ "run_id": "f9ccad15-c01a-4eea-8a9e-8a667368f204",
  "counted": "calculators on the website, without practice exams and summaries",
  "active": 748,
  "answer_checked": 680,
@@ -47,7 +47,7 @@
    "answer_checked_calculators": 47,
    "any_test_calculators": 47,
    "answer_checked_problems": 1108,
-   "unchanged_problems": 163,
+   "unchanged_problems": 162,
    "not_passed": 0
   },
   "discrete": {
@@ -74,7 +74,7 @@
    "answer_checked_calculators": 41,
    "any_test_calculators": 42,
    "answer_checked_problems": 1099,
-   "unchanged_problems": 64,
+   "unchanged_problems": 63,
    "not_passed": 0
   },
   "wordprob": {
@@ -101,7 +101,7 @@
    "answer_checked_calculators": 23,
    "any_test_calculators": 23,
    "answer_checked_problems": 170,
-   "unchanged_problems": 35,
+   "unchanged_problems": 34,
    "not_passed": 0
   },
   "calculus": {
@@ -119,7 +119,7 @@
    "answer_checked_calculators": 20,
    "any_test_calculators": 20,
    "answer_checked_problems": 851,
-   "unchanged_problems": 89,
+   "unchanged_problems": 91,
    "not_passed": 0
   },
   "trig": {
@@ -137,7 +137,7 @@
    "answer_checked_calculators": 17,
    "any_test_calculators": 17,
    "answer_checked_problems": 93,
-   "unchanged_problems": 7,
+   "unchanged_problems": 8,
    "not_passed": 0
   },
   "chemistry": {
