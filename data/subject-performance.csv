@@ -1,22 +1,22 @@
 benchmark_run_id,subject,problems,p50_us,p95_us
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Geometry,17,21215,23592
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Calculus,1,21026,21026
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Physics,3,20894,22142
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Linear algebra,2,20384,26125
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Basic math,18,20368,25917
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Pre-calculus,5,20288,21478
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Algebra,14,20278,31562
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Statistics,10,20258,71222
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Economics,1,20040,20040
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Word problems,7,19974,22016
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Pre-algebra,16,19814,21740
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Finance,3,19787,20161
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Conversions,9,19772,24160
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Discrete math,11,19552,21254
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Chemistry,1,19190,19190
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Other,8,19181,21700
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Trigonometry,5,19028,19784
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Miscellaneous,1,18709,18709
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Biology,1,18560,18560
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Set theory,2,18327,22156
-f93c08ca-b8df-47a6-9129-cdd09e30b957,Gaming,2,18063,19112
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Calculus,1,25268,25268
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Trigonometry,5,21334,22350
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Finance,3,21320,22101
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Other,8,21308,22339
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Miscellaneous,1,21279,21279
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Economics,1,21036,21036
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Gaming,2,20926,21920
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Chemistry,1,20908,20908
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Geometry,17,20838,27736
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Word problems,7,20803,23220
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Conversions,9,20756,25036
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Pre-calculus,5,20497,25603
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Pre-algebra,16,20322,24021
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Algebra,14,20261,31893
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Basic math,18,20216,27651
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Discrete math,11,20008,22181
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Set theory,2,19988,20562
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Physics,3,19923,20144
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Statistics,10,19870,72160
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Biology,1,19083,19083
+ffdfee12-7ef4-480a-a3e2-bbbf288763e3,Linear algebra,2,19046,26014
