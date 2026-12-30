@@ -1,14 +1,14 @@
 # Regression verification report
 
-**✅ Passed** · 10,194 passed of 10,194 planned · finished 2026-12-30T19:47:22Z
+**✅ Passed** · 10,194 passed of 10,194 planned · finished 2026-12-30T19:58:46Z
 
 | | |
 |---|---|
-| Release tested | site-2026-12-30-13 |
+| Release tested | site-2026-12-30-14 |
 | Test list | 2026.12-33 (approved by the owner) |
 | Scope and place | Full list, local copy of the released code |
 | Failed / errors / skipped / missing | 0 / 0 / 0 / 0 |
-| Run | `13e3e90c-21bd-4679-ada9-f41a0d3e3f68` |
+| Run | `1a8d0cd7-5bfc-420d-af06-f38c32df9b4d` |
 
 ## What was checked
 
@@ -64,7 +64,7 @@
 
 These times come from the correctness run. They are not benchmark results: see the [speed benchmark](benchmarks/latest.md).
 
-Median 19,029 µs, 95th percentile 56,129 µs, 99th percentile 126,751 µs, 10,194 timed problems. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
+Median 18,748 µs, 95th percentile 48,670 µs, 99th percentile 120,493 µs, 10,194 timed problems. Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.
 
 ## Limits
 
