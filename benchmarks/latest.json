@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "report_type": "controlled_speed_benchmark",
- "benchmark_run_id": "472dfd0c-a9dd-434e-8be4-7d20b6631dc3",
- "release_id": "site-2026-12-29-29",
+ "benchmark_run_id": "86c74da9-8fb9-4a4f-85fb-9fc5961ee27e",
+ "release_id": "site-2026-12-29-30",
  "suite_version": "2026.12-33",
  "timing_profile_id": "e18cb1faba42",
  "environment": "one development computer; one request at a time; warm cache",
  "status": "passed",
- "finished_at": "2026-12-30T04:12:24Z",
+ "finished_at": "2026-12-30T04:21:21Z",
  "unit": "microseconds",
  "metric": "per_case_median_calculator_page_elapsed_us",
  "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
@@ -25,147 +25,147 @@
   "warmup_samples": 411
  },
  "latency_us": {
-  "min": 17422,
-  "p50": 19690,
-  "mean": 20734,
-  "p95": 22203,
-  "p99": 69166,
-  "max": 74320
+  "min": 17229,
+  "p50": 18950,
+  "mean": 19979,
+  "p95": 21241,
+  "p99": 64396,
+  "max": 74671
  },
  "by_subject": {
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 20320,
-   "p95": 21670
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 20318,
-   "p95": 20594
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 19664,
+   "p95": 74671
   },
   "linear": {
    "subject": "Linear algebra",
    "cases": 2,
-   "p50": 20300,
-   "p95": 27924
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 19920,
-   "p95": 74320
+   "p50": 19620,
+   "p95": 25230
   },
   "misc": {
    "subject": "Miscellaneous",
    "cases": 1,
-   "p50": 19898,
-   "p95": 19898
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 19842,
-   "p95": 21407
-  },
-  "physics": {
-   "subject": "Physics",
-   "cases": 3,
-   "p50": 19764,
-   "p95": 20203
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 19694,
-   "p95": 20002
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 19690,
-   "p95": 22116
+   "p50": 19619,
+   "p95": 19619
   },
   "chemistry": {
    "subject": "Chemistry",
    "cases": 1,
-   "p50": 19672,
-   "p95": 19672
+   "p50": 19515,
+   "p95": 19515
   },
   "algebra": {
    "subject": "Algebra",
    "cases": 14,
-   "p50": 19634,
-   "p95": 30650
-  },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 19628,
-   "p95": 19654
-  },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 19610,
-   "p95": 19610
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 19519,
-   "p95": 20848
-  },
-  "finance": {
-   "subject": "Finance",
-   "cases": 3,
-   "p50": 19466,
-   "p95": 19604
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 19350,
-   "p95": 24436
-  },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 19216,
-   "p95": 19782
+   "p50": 19430,
+   "p95": 29628
   },
   "econ": {
    "subject": "Economics",
    "cases": 1,
-   "p50": 19100,
-   "p95": 19100
+   "p50": 19091,
+   "p95": 19091
   },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 18948,
-   "p95": 20144
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 19036,
+   "p95": 19834
   },
   "trig": {
    "subject": "Trigonometry",
    "cases": 5,
-   "p50": 18942,
-   "p95": 21084
+   "p50": 19010,
+   "p95": 19733
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 18970,
+   "p95": 20605
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 18950,
+   "p95": 21241
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 18906,
+   "p95": 20470
+  },
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 18788,
+   "p95": 19472
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 18754,
+   "p95": 20457
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 18744,
+   "p95": 19674
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 18740,
+   "p95": 25694
+  },
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 18704,
+   "p95": 19992
   },
   "calculus": {
    "subject": "Calculus",
    "cases": 1,
-   "p50": 18546,
-   "p95": 18546
+   "p50": 18695,
+   "p95": 18695
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 18372,
+   "p95": 18558
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 18370,
+   "p95": 19388
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 18159,
+   "p95": 18159
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 17373,
+   "p95": 19678
   }
  },
  "comparison": {
-  "baseline_benchmark_run_id": "9d1f96d3-4d3b-4841-9e91-806308418c8c",
+  "baseline_benchmark_run_id": "472dfd0c-a9dd-434e-8be4-7d20b6631dc3",
   "matched_cases": 137,
-  "baseline_mean_us": 20438,
-  "current_mean_us": 20734,
-  "duration_reduction_pct": -1.4
+  "baseline_mean_us": 20734,
+  "current_mean_us": 19979,
+  "duration_reduction_pct": 3.6
  },
  "methodology_url": "https://github.com/mathcelebrity/math-verification/blob/main/BENCHMARK_METHODOLOGY.md",
  "limitations": [
