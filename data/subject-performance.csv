@@ -1,22 +1,22 @@
 benchmark_run_id,subject,problems,p50_us,p95_us
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Calculus,1,23893,23893
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Biology,1,22844,22844
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Algebra,14,22562,33141
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Linear algebra,2,22396,33506
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Word problems,7,22295,24199
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Miscellaneous,1,21997,21997
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Basic math,18,21936,28764
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Conversions,9,21886,23609
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Trigonometry,5,21856,23078
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Economics,1,21836,21836
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Geometry,17,21809,23590
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Pre-algebra,16,21792,24604
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Pre-calculus,5,21620,23558
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Statistics,10,21620,63456
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Gaming,2,21466,22081
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Discrete math,11,21308,23428
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Other,8,21224,23904
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Physics,3,20756,22589
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Chemistry,1,20416,20416
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Finance,3,19844,20584
-a3eafea9-37bd-49f8-8405-ae6ed03f9971,Set theory,2,18879,20664
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Miscellaneous,1,24002,24002
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Biology,1,22640,22640
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Conversions,9,22361,24104
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Algebra,14,22114,31650
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Pre-calculus,5,22001,22918
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Statistics,10,21980,59179
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Finance,3,21918,25524
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Geometry,17,21902,23946
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Calculus,1,21797,21797
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Chemistry,1,21789,21789
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Basic math,18,21474,27672
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Word problems,7,21391,25787
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Discrete math,11,21062,22875
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Trigonometry,5,21041,22524
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Pre-algebra,16,20819,23108
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Gaming,2,20354,20708
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Economics,1,20353,20353
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Other,8,20235,22786
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Linear algebra,2,19948,32318
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Set theory,2,19719,20498
+9bfe9c5b-c2d0-4c1e-b744-800fc9da7a95,Physics,3,19597,24736
