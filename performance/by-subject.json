@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "e2fae30d-6cc4-496d-81aa-831a33b26281",
+ "benchmark_run_id": "f93c08ca-b8df-47a6-9129-cdd09e30b957",
  "unit": "microseconds",
  "by_subject": {
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 22300,
-   "p95": 22300
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 21215,
+   "p95": 23592
   },
   "calculus": {
    "subject": "Calculus",
    "cases": 1,
-   "p50": 21564,
-   "p95": 21564
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 21532,
-   "p95": 22656
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 21255,
-   "p95": 23370
-  },
-  "linear": {
-   "subject": "Linear algebra",
-   "cases": 2,
-   "p50": 21158,
-   "p95": 27784
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 21124,
-   "p95": 23418
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21096,
-   "p95": 23342
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 20870,
-   "p95": 29866
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 20588,
-   "p95": 74368
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 20545,
-   "p95": 22256
-  },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 20534,
-   "p95": 21410
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 20324,
-   "p95": 24708
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 20310,
-   "p95": 23570
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 20279,
-   "p95": 23172
-  },
-  "misc": {
-   "subject": "Miscellaneous",
-   "cases": 1,
-   "p50": 20254,
-   "p95": 20254
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 20180,
-   "p95": 28090
+   "p50": 21026,
+   "p95": 21026
   },
   "physics": {
    "subject": "Physics",
    "cases": 3,
-   "p50": 20119,
-   "p95": 20444
+   "p50": 20894,
+   "p95": 22142
   },
-  "settheory": {
-   "subject": "Set theory",
+  "linear": {
+   "subject": "Linear algebra",
    "cases": 2,
-   "p50": 20082,
-   "p95": 21500
+   "p50": 20384,
+   "p95": 26125
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 20368,
+   "p95": 25917
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 20288,
+   "p95": 21478
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 20278,
+   "p95": 31562
+  },
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 20258,
+   "p95": 71222
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 20040,
+   "p95": 20040
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 19974,
+   "p95": 22016
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 19814,
+   "p95": 21740
   },
   "finance": {
    "subject": "Finance",
    "cases": 3,
-   "p50": 19984,
-   "p95": 20707
+   "p50": 19787,
+   "p95": 20161
   },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 19790,
-   "p95": 19790
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 19772,
+   "p95": 24160
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 19552,
+   "p95": 21254
   },
   "chemistry": {
    "subject": "Chemistry",
    "cases": 1,
-   "p50": 19613,
-   "p95": 19613
+   "p50": 19190,
+   "p95": 19190
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 19181,
+   "p95": 21700
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 19028,
+   "p95": 19784
+  },
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 18709,
+   "p95": 18709
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 18560,
+   "p95": 18560
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 18327,
+   "p95": 22156
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 18063,
+   "p95": 19112
   }
  }
 }
