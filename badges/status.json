@@ -1,10 +1,10 @@
 {
  "regression": {
   "status": "passed",
-  "finished_at": "2027-01-01T00:32:16Z"
+  "finished_at": "2027-01-01T01:10:50Z"
  },
  "benchmark": {
   "status": "passed",
-  "finished_at": "2027-01-01T00:33:59Z"
+  "finished_at": "2027-01-01T01:13:00Z"
  }
 }
