@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344",
+ "benchmark_run_id": "a483fbcd-5b82-4c65-bd05-a4cf23226093",
  "unit": "microseconds",
  "by_subject": {
-  "misc": {
-   "subject": "Miscellaneous",
-   "cases": 1,
-   "p50": 22088,
-   "p95": 22088
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21555,
-   "p95": 23862
-  },
   "geometry": {
    "subject": "Geometry",
    "cases": 17,
-   "p50": 21502,
-   "p95": 22887
-  },
-  "finance": {
-   "subject": "Finance",
-   "cases": 3,
-   "p50": 21342,
-   "p95": 21588
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 21288,
-   "p95": 65657
-  },
-  "physics": {
-   "subject": "Physics",
-   "cases": 3,
-   "p50": 21214,
-   "p95": 21877
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21066,
-   "p95": 35902
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 21064,
-   "p95": 22859
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 21005,
-   "p95": 23169
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 20944,
-   "p95": 23696
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 20874,
-   "p95": 22162
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 20797,
-   "p95": 21335
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 20752,
-   "p95": 27314
-  },
-  "calculus": {
-   "subject": "Calculus",
-   "cases": 1,
-   "p50": 20725,
-   "p95": 20725
-  },
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 20714,
-   "p95": 20714
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 20654,
-   "p95": 23910
-  },
-  "linear": {
-   "subject": "Linear algebra",
-   "cases": 2,
-   "p50": 20634,
-   "p95": 30044
-  },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 20534,
-   "p95": 22358
+   "p50": 21672,
+   "p95": 22959
   },
   "biology": {
    "subject": "Biology",
    "cases": 1,
-   "p50": 20452,
-   "p95": 20452
+   "p50": 21643,
+   "p95": 21643
   },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 19927,
-   "p95": 20526
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 21480,
+   "p95": 70926
+  },
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 21374,
+   "p95": 21374
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 21272,
+   "p95": 31118
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 21242,
+   "p95": 21242
   },
   "chemistry": {
    "subject": "Chemistry",
    "cases": 1,
-   "p50": 18630,
-   "p95": 18630
+   "p50": 21140,
+   "p95": 21140
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 21069,
+   "p95": 22746
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 20982,
+   "p95": 22750
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 20920,
+   "p95": 21612
+  },
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 20846,
+   "p95": 22420
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 20806,
+   "p95": 21758
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 20805,
+   "p95": 27218
+  },
+  "linear": {
+   "subject": "Linear algebra",
+   "cases": 2,
+   "p50": 20801,
+   "p95": 29222
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 20778,
+   "p95": 21880
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 20703,
+   "p95": 20898
+  },
+  "calculus": {
+   "subject": "Calculus",
+   "cases": 1,
+   "p50": 20651,
+   "p95": 20651
+  },
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 20602,
+   "p95": 22331
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 20342,
+   "p95": 20356
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 20304,
+   "p95": 22166
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 20216,
+   "p95": 23042
   }
  }
 }
