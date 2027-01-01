@@ -1,6 +1,6 @@
 {
  "period": "2026",
- "state": "open",
+ "state": "closed",
  "full_runs": 104,
  "passed_runs": 86,
  "not_passed_runs": 18,
