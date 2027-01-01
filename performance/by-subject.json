@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "727c55ae-936f-4e20-8a56-69db7a9a2a88",
+ "benchmark_run_id": "078fddc5-f42d-43dd-a957-47975b7e439c",
  "unit": "microseconds",
  "by_subject": {
-  "linear": {
-   "subject": "Linear algebra",
-   "cases": 2,
-   "p50": 22826,
-   "p95": 30914
-  },
   "misc": {
    "subject": "Miscellaneous",
    "cases": 1,
-   "p50": 22001,
-   "p95": 22001
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 21755,
-   "p95": 22738
+   "p50": 24568,
+   "p95": 24568
   },
   "stats": {
    "subject": "Statistics",
    "cases": 10,
-   "p50": 21582,
-   "p95": 70414
+   "p50": 23604,
+   "p95": 67550
   },
   "geometry": {
    "subject": "Geometry",
    "cases": 17,
-   "p50": 21554,
-   "p95": 24144
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 21462,
-   "p95": 23018
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 21291,
-   "p95": 23878
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21258,
-   "p95": 32216
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21246,
-   "p95": 22959
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 20972,
-   "p95": 21379
-  },
-  "calculus": {
-   "subject": "Calculus",
-   "cases": 1,
-   "p50": 20966,
-   "p95": 20966
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 20942,
-   "p95": 28322
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 20874,
-   "p95": 22144
-  },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 20738,
-   "p95": 21448
-  },
-  "finance": {
-   "subject": "Finance",
-   "cases": 3,
-   "p50": 20730,
-   "p95": 21438
-  },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 20716,
-   "p95": 20716
+   "p50": 22598,
+   "p95": 23592
   },
   "precalculus": {
    "subject": "Pre-calculus",
    "cases": 5,
-   "p50": 20574,
-   "p95": 21084
+   "p50": 22541,
+   "p95": 24369
   },
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 20563,
-   "p95": 20563
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 22327,
+   "p95": 33098
   },
-  "chemistry": {
-   "subject": "Chemistry",
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 22212,
+   "p95": 22323
+  },
+  "linear": {
+   "subject": "Linear algebra",
+   "cases": 2,
+   "p50": 22201,
+   "p95": 30059
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 22194,
+   "p95": 23631
+  },
+  "calculus": {
+   "subject": "Calculus",
    "cases": 1,
-   "p50": 20172,
-   "p95": 20172
+   "p50": 22112,
+   "p95": 22112
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 22096,
+   "p95": 22920
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 21954,
+   "p95": 22224
   },
   "settheory": {
    "subject": "Set theory",
    "cases": 2,
-   "p50": 20066,
-   "p95": 20234
+   "p50": 21900,
+   "p95": 22457
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 21672,
+   "p95": 22725
+  },
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 21639,
+   "p95": 22285
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 21626,
+   "p95": 25970
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 21480,
+   "p95": 27727
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 21278,
+   "p95": 21278
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 21266,
+   "p95": 21266
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 21173,
+   "p95": 22158
   },
   "physics": {
    "subject": "Physics",
    "cases": 3,
-   "p50": 19750,
-   "p95": 20768
+   "p50": 20978,
+   "p95": 21607
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 19664,
+   "p95": 19664
   }
  }
 }
