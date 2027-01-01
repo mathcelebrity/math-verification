@@ -189,30 +189,30 @@
   "by_subject": {
    "type": "object",
    "required": [
-    "convert",
-    "calculus",
-    "algebra",
-    "gaming",
+    "misc",
+    "econ",
+    "precalculus",
     "geometry",
-    "linear",
+    "calculus",
+    "chemistry",
+    "prealgebra",
     "stats",
-    "basic",
+    "gaming",
+    "algebra",
+    "convert",
     "trig",
     "finance",
-    "prealgebra",
-    "biology",
     "discrete",
-    "other",
-    "misc",
-    "precalculus",
     "wordprob",
+    "other",
+    "basic",
     "physics",
-    "econ",
-    "chemistry",
+    "biology",
+    "linear",
     "settheory"
    ],
    "properties": {
-    "convert": {
+    "misc": {
      "type": "object",
      "required": [
       "subject",
@@ -244,7 +244,7 @@
       }
      }
     },
-    "calculus": {
+    "econ": {
      "type": "object",
      "required": [
       "subject",
@@ -276,39 +276,7 @@
       }
      }
     },
-    "algebra": {
-     "type": "object",
-     "required": [
-      "subject",
-      "cases",
-      "p50",
-      "p95"
-     ],
-     "properties": {
-      "subject": {
-       "type": "string"
-      },
-      "cases": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p50": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p95": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      }
-     }
-    },
-    "gaming": {
+    "precalculus": {
      "type": "object",
      "required": [
       "subject",
@@ -372,7 +340,71 @@
       }
      }
     },
-    "linear": {
+    "calculus": {
+     "type": "object",
+     "required": [
+      "subject",
+      "cases",
+      "p50",
+      "p95"
+     ],
+     "properties": {
+      "subject": {
+       "type": "string"
+      },
+      "cases": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p50": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p95": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "chemistry": {
+     "type": "object",
+     "required": [
+      "subject",
+      "cases",
+      "p50",
+      "p95"
+     ],
+     "properties": {
+      "subject": {
+       "type": "string"
+      },
+      "cases": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p50": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p95": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "prealgebra": {
      "type": "object",
      "required": [
       "subject",
@@ -436,7 +468,71 @@
       }
      }
     },
-    "basic": {
+    "gaming": {
+     "type": "object",
+     "required": [
+      "subject",
+      "cases",
+      "p50",
+      "p95"
+     ],
+     "properties": {
+      "subject": {
+       "type": "string"
+      },
+      "cases": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p50": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p95": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "algebra": {
+     "type": "object",
+     "required": [
+      "subject",
+      "cases",
+      "p50",
+      "p95"
+     ],
+     "properties": {
+      "subject": {
+       "type": "string"
+      },
+      "cases": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p50": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p95": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "convert": {
      "type": "object",
      "required": [
       "subject",
@@ -532,167 +628,7 @@
       }
      }
     },
-    "prealgebra": {
-     "type": "object",
-     "required": [
-      "subject",
-      "cases",
-      "p50",
-      "p95"
-     ],
-     "properties": {
-      "subject": {
-       "type": "string"
-      },
-      "cases": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p50": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p95": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      }
-     }
-    },
-    "biology": {
-     "type": "object",
-     "required": [
-      "subject",
-      "cases",
-      "p50",
-      "p95"
-     ],
-     "properties": {
-      "subject": {
-       "type": "string"
-      },
-      "cases": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p50": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p95": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      }
-     }
-    },
     "discrete": {
-     "type": "object",
-     "required": [
-      "subject",
-      "cases",
-      "p50",
-      "p95"
-     ],
-     "properties": {
-      "subject": {
-       "type": "string"
-      },
-      "cases": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p50": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p95": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      }
-     }
-    },
-    "other": {
-     "type": "object",
-     "required": [
-      "subject",
-      "cases",
-      "p50",
-      "p95"
-     ],
-     "properties": {
-      "subject": {
-       "type": "string"
-      },
-      "cases": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p50": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p95": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      }
-     }
-    },
-    "misc": {
-     "type": "object",
-     "required": [
-      "subject",
-      "cases",
-      "p50",
-      "p95"
-     ],
-     "properties": {
-      "subject": {
-       "type": "string"
-      },
-      "cases": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p50": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      },
-      "p95": {
-       "type": [
-        "integer",
-        "null"
-       ]
-      }
-     }
-    },
-    "precalculus": {
      "type": "object",
      "required": [
       "subject",
@@ -756,6 +692,70 @@
       }
      }
     },
+    "other": {
+     "type": "object",
+     "required": [
+      "subject",
+      "cases",
+      "p50",
+      "p95"
+     ],
+     "properties": {
+      "subject": {
+       "type": "string"
+      },
+      "cases": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p50": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p95": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "basic": {
+     "type": "object",
+     "required": [
+      "subject",
+      "cases",
+      "p50",
+      "p95"
+     ],
+     "properties": {
+      "subject": {
+       "type": "string"
+      },
+      "cases": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p50": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "p95": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
     "physics": {
      "type": "object",
      "required": [
@@ -788,7 +788,7 @@
       }
      }
     },
-    "econ": {
+    "biology": {
      "type": "object",
      "required": [
       "subject",
@@ -820,7 +820,7 @@
       }
      }
     },
-    "chemistry": {
+    "linear": {
      "type": "object",
      "required": [
       "subject",
@@ -887,10 +887,43 @@
    }
   },
   "comparison": {
-   "type": [
-    "object",
-    "null"
-   ]
+   "type": "object",
+   "required": [
+    "baseline_benchmark_run_id",
+    "matched_cases",
+    "baseline_mean_us",
+    "current_mean_us",
+    "duration_reduction_pct"
+   ],
+   "properties": {
+    "baseline_benchmark_run_id": {
+     "type": "string"
+    },
+    "matched_cases": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "baseline_mean_us": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "current_mean_us": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "duration_reduction_pct": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   }
   },
   "methodology_url": {
    "type": "string"

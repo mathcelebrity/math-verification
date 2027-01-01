@@ -10,7 +10,7 @@ These are our own tests. They are not a certification by another organization, a
 
 ## Mathematical regression verification
 
-**✅ Passed** · **10,199 of 10,199** test problems passed, 0 did not · 2027-01-01T02:03:20Z · release site-2026-12-31-12 · test list 2026.12-34
+**✅ Passed** · **10,199 of 10,199** test problems passed, 0 did not · 2027-01-01T02:37:54Z · release site-2026-12-31-13 · test list 2026.12-34
 
 - 9,065 problems are compared with an answer worked out **apart from our calculators**, by a separate program or by hand.
 - 1,134 problems are compared only with our own earlier answer. They catch changes, but do not prove that the answer is right.
@@ -26,7 +26,7 @@ These are our own tests. They are not a certification by another organization, a
 
 ## Computational speed benchmarks
 
-Median **21,592 µs**, 95th percentile **25,178 µs**, 137 problems, 2027-01-01T02:05:09Z. This is the time of the whole calculator page program, without the search and the network. It is not the time of the mathematics alone.
+Median **21,158 µs**, 95th percentile **24,038 µs**, 137 problems, 2027-01-01T02:39:39Z. This is the time of the whole calculator page program, without the search and the network. It is not the time of the mathematics alone.
 
 ![Line: median and 95th percentile time of each benchmark](charts/latest/solver-time-history.svg)
 
