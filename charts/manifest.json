@@ -3,59 +3,59 @@
  "charts": {
   "accuracy-by-assertion": {
    "file": "charts/latest/accuracy-by-assertion.svg",
-   "sha256": "a6326dc71bfe58110f2f4fb5def10f2c5ca5e28b270b2a16777b6b521f9ec3c6",
+   "sha256": "b98cc9299545626b2b129aabf101aba17c0c8e725e7db1e961c8b3ebc97e6bca",
    "source": "data/accuracy-by-check.csv",
-   "source_sha256": "f0b14a7341af77d63b90c174c6ecce527fee4889ba6684b441b558b6c1c7dd94",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "source_sha256": "bb5ad78648d86ab1a49f1e191af4ae47ce3f22f4d6966142d786791f6762d7ab",
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   },
   "pass-rate-history": {
    "file": "charts/latest/pass-rate-history.svg",
-   "sha256": "91bf83154fb83b4bbcffaa2231979eea29a101a9b87bced3043e9cd0bd7fd4a1",
+   "sha256": "3b9f57b5770367557c20f9f2fe6e9c9797699e350359dfb502cbe38701f3f697",
    "source": "data/regression-history.csv",
-   "source_sha256": "bd3970440d66df4802e10fa77620ad443ce88e469277248d2639b6dcddc24363",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "source_sha256": "e2410e14b11b5a93288d6a20d7c34e853f0363edb5f31a8ef0972dccbf4cf404",
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   },
   "calculator-coverage": {
    "file": "charts/latest/calculator-coverage.svg",
    "sha256": "2d385605c34ef4058a1fd6d9abf7c4553dbb4e55c6ac0d3806abb0a079805a05",
    "source": "data/calculator-coverage.csv",
    "source_sha256": "abcfa66425c26913e6b5ca4447b6aa6804bb1618e672daf74cb6112f60bf2933",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   },
   "pattern-coverage": {
    "file": "charts/latest/pattern-coverage.svg",
    "sha256": "9dd8f031c5aa2f01d02aeb2b169cafb1802b7f448ffed7f399285e6986faed69",
    "source": "data/pattern-coverage.csv",
-   "source_sha256": "669aad133b21288fcdc5554d8f6fdb1b052fb268175b8df5e8b1032d11296fd0",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "source_sha256": "d2bc8063b09715b2646df94dc3d0e8b98fa4e7b0bb807210f4762bd22d7f1314",
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   },
   "solver-time-history": {
    "file": "charts/latest/solver-time-history.svg",
-   "sha256": "c3f513bce85ee0cca22db6bc648773bddfc65685f864f00c38b97d2bc3029d3e",
+   "sha256": "07fb6fb0302a0095892d158bb5f49d1e973e69ddda4379a9b8b3a8084d55874d",
    "source": "data/benchmark-history.csv",
-   "source_sha256": "7b13bd81799382a2064f7f7894235d8c0daccccf6c37a06f65dd91065f1d54d1",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "source_sha256": "4253dd6452effb0f145346e67d3580a1b06ea51e4daa4704ad1d8f8b281e54f9",
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   },
   "subject-performance": {
    "file": "charts/latest/subject-performance.svg",
-   "sha256": "4f779f4dadf3802d07ada81bd1f58e313619251566afcddb80d6d528092e55e0",
+   "sha256": "602e7f6de6e33e9defe12bbf945fe194efc8e7a11355190c71429b86f279f8f4",
    "source": "data/subject-performance.csv",
-   "source_sha256": "ebaa268766787d72e732fcaa142171ffe679975990e5c6f701b431dfa18898ac",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "source_sha256": "2226bbe25da22ed7648d6c98ec5482ba7890006cae08630035cb9e2e86b93dcd",
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   },
   "category-improvement": {
    "file": "charts/latest/category-improvement.svg",
    "sha256": "39b6eaedb28db757b9d661be273696f275378e79c1a08b27dcaa3e7e9ba87242",
    "source": "data/benchmark-history.csv",
-   "source_sha256": "7b13bd81799382a2064f7f7894235d8c0daccccf6c37a06f65dd91065f1d54d1",
-   "regression_run_id": "134d7aa5-bd8f-474b-bdfe-71515be557f3",
-   "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf"
+   "source_sha256": "4253dd6452effb0f145346e67d3580a1b06ea51e4daa4704ad1d8f8b281e54f9",
+   "regression_run_id": "ac470e68-bfed-4dd2-b0c9-e2d38c5877b1",
+   "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344"
   }
  }
 }

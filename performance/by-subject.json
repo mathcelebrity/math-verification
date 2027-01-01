@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "79618b6f-43cd-4cfa-bf3a-9dd7752402bf",
+ "benchmark_run_id": "6ffdf46f-0f0e-4ac2-89da-36489bb6f344",
  "unit": "microseconds",
  "by_subject": {
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 22396,
-   "p95": 73920
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 22168,
-   "p95": 22540
-  },
   "misc": {
    "subject": "Miscellaneous",
    "cases": 1,
-   "p50": 22024,
-   "p95": 22024
-  },
-  "finance": {
-   "subject": "Finance",
-   "cases": 3,
-   "p50": 21947,
-   "p95": 22416
-  },
-  "calculus": {
-   "subject": "Calculus",
-   "cases": 1,
-   "p50": 21852,
-   "p95": 21852
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 21847,
-   "p95": 23879
+   "p50": 22088,
+   "p95": 22088
   },
   "convert": {
    "subject": "Conversions",
    "cases": 9,
-   "p50": 21838,
-   "p95": 23722
+   "p50": 21555,
+   "p95": 23862
   },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 21668,
-   "p95": 23918
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 21502,
+   "p95": 22887
   },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21647,
-   "p95": 34787
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 21342,
+   "p95": 21588
   },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 21314,
-   "p95": 26952
-  },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 21283,
-   "p95": 21283
-  },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 21190,
-   "p95": 22091
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 21048,
-   "p95": 24756
-  },
-  "chemistry": {
-   "subject": "Chemistry",
-   "cases": 1,
-   "p50": 20928,
-   "p95": 20928
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 20908,
-   "p95": 23656
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 20807,
-   "p95": 23002
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 20795,
-   "p95": 23878
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 21288,
+   "p95": 65657
   },
   "physics": {
    "subject": "Physics",
    "cases": 3,
-   "p50": 20677,
-   "p95": 20980
+   "p50": 21214,
+   "p95": 21877
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 21066,
+   "p95": 35902
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 21064,
+   "p95": 22859
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 21005,
+   "p95": 23169
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 20944,
+   "p95": 23696
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 20874,
+   "p95": 22162
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 20797,
+   "p95": 21335
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 20752,
+   "p95": 27314
+  },
+  "calculus": {
+   "subject": "Calculus",
+   "cases": 1,
+   "p50": 20725,
+   "p95": 20725
   },
   "econ": {
    "subject": "Economics",
    "cases": 1,
-   "p50": 20196,
-   "p95": 20196
+   "p50": 20714,
+   "p95": 20714
   },
-  "gaming": {
-   "subject": "Gaming",
-   "cases": 2,
-   "p50": 20053,
-   "p95": 21641
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 20654,
+   "p95": 23910
   },
   "linear": {
    "subject": "Linear algebra",
    "cases": 2,
-   "p50": 19256,
-   "p95": 29106
+   "p50": 20634,
+   "p95": 30044
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 20534,
+   "p95": 22358
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 20452,
+   "p95": 20452
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 19927,
+   "p95": 20526
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 18630,
+   "p95": 18630
   }
  }
 }
