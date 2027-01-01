@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "a483fbcd-5b82-4c65-bd05-a4cf23226093",
+ "benchmark_run_id": "4915404a-f294-4b4d-b6b6-94b9876d217b",
  "unit": "microseconds",
  "by_subject": {
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 21672,
-   "p95": 22959
-  },
-  "biology": {
-   "subject": "Biology",
+  "calculus": {
+   "subject": "Calculus",
    "cases": 1,
-   "p50": 21643,
-   "p95": 21643
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 21480,
-   "p95": 70926
-  },
-  "misc": {
-   "subject": "Miscellaneous",
-   "cases": 1,
-   "p50": 21374,
-   "p95": 21374
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 21272,
-   "p95": 31118
-  },
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 21242,
-   "p95": 21242
-  },
-  "chemistry": {
-   "subject": "Chemistry",
-   "cases": 1,
-   "p50": 21140,
-   "p95": 21140
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 21069,
-   "p95": 22746
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 20982,
-   "p95": 22750
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 20920,
-   "p95": 21612
-  },
-  "finance": {
-   "subject": "Finance",
-   "cases": 3,
-   "p50": 20846,
-   "p95": 22420
-  },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 20806,
-   "p95": 21758
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 20805,
-   "p95": 27218
+   "p50": 21662,
+   "p95": 21662
   },
   "linear": {
    "subject": "Linear algebra",
    "cases": 2,
-   "p50": 20801,
-   "p95": 29222
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 20778,
-   "p95": 21880
+   "p50": 21366,
+   "p95": 29490
   },
   "gaming": {
    "subject": "Gaming",
    "cases": 2,
-   "p50": 20703,
-   "p95": 20898
+   "p50": 21324,
+   "p95": 21344
   },
-  "calculus": {
-   "subject": "Calculus",
-   "cases": 1,
-   "p50": 20651,
-   "p95": 20651
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 21322,
+   "p95": 23462
   },
   "physics": {
    "subject": "Physics",
    "cases": 3,
-   "p50": 20602,
-   "p95": 22331
+   "p50": 21276,
+   "p95": 22997
   },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 20342,
-   "p95": 20356
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 21217,
+   "p95": 31700
   },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 20304,
-   "p95": 22166
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 21156,
+   "p95": 21819
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 21047,
+   "p95": 21047
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 21000,
+   "p95": 27032
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 20908,
+   "p95": 22843
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 20822,
+   "p95": 23316
+  },
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 20814,
+   "p95": 72429
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 20723,
+   "p95": 21729
   },
   "other": {
    "subject": "Other",
    "cases": 8,
-   "p50": 20216,
-   "p95": 23042
+   "p50": 20628,
+   "p95": 22668
+  },
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 20611,
+   "p95": 20611
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 20497,
+   "p95": 22014
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 20331,
+   "p95": 21106
+  },
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 20136,
+   "p95": 21228
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 19980,
+   "p95": 19980
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 19632,
+   "p95": 22984
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 19516,
+   "p95": 19516
   }
  }
 }
