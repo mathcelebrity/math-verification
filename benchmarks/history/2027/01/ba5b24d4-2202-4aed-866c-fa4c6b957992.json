@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "report_type": "controlled_speed_benchmark",
+ "benchmark_run_id": "ba5b24d4-2202-4aed-866c-fa4c6b957992",
+ "release_id": "site-2026-12-31-12",
+ "suite_version": "2026.12-34",
+ "timing_profile_id": "e18cb1faba42",
+ "environment": "one development computer; one request at a time; warm cache",
+ "status": "passed",
+ "finished_at": "2027-01-01T02:05:09Z",
+ "unit": "microseconds",
+ "metric": "per_case_median_calculator_page_elapsed_us",
+ "definition": "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
+ "policy": {
+  "warmup_runs_not_counted": 3,
+  "measured_runs": 10,
+  "case_choice": "the first answer-checked problem of each calculator"
+ },
+ "counts": {
+  "planned_cases": 137,
+  "eligible_measured_cases": 137,
+  "missing_cases": 0,
+  "failed_cases": 0,
+  "measured_samples": 1370,
+  "warmup_samples": 411
+ },
+ "latency_us": {
+  "min": 19585,
+  "p50": 21592,
+  "mean": 22679,
+  "p95": 25178,
+  "p99": 70760,
+  "max": 76526
+ },
+ "by_subject": {
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 22388,
+   "p95": 24102
+  },
+  "calculus": {
+   "subject": "Calculus",
+   "cases": 1,
+   "p50": 22306,
+   "p95": 22306
+  },
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 22184,
+   "p95": 31336
+  },
+  "gaming": {
+   "subject": "Gaming",
+   "cases": 2,
+   "p50": 22050,
+   "p95": 22222
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 21818,
+   "p95": 23006
+  },
+  "linear": {
+   "subject": "Linear algebra",
+   "cases": 2,
+   "p50": 21770,
+   "p95": 32411
+  },
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 21732,
+   "p95": 76526
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 21563,
+   "p95": 29418
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 21484,
+   "p95": 22859
+  },
+  "finance": {
+   "subject": "Finance",
+   "cases": 3,
+   "p50": 21424,
+   "p95": 22532
+  },
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 21410,
+   "p95": 23464
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 21308,
+   "p95": 21308
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 21181,
+   "p95": 23604
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 21162,
+   "p95": 25178
+  },
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 21082,
+   "p95": 21082
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 21025,
+   "p95": 22274
+  },
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 20791,
+   "p95": 21724
+  },
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 20696,
+   "p95": 21921
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 20394,
+   "p95": 20394
+  },
+  "chemistry": {
+   "subject": "Chemistry",
+   "cases": 1,
+   "p50": 20222,
+   "p95": 20222
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 19832,
+   "p95": 21724
+  }
+ },
+ "comparison": null,
+ "methodology_url": "https://github.com/mathcelebrity/math-verification/blob/main/BENCHMARK_METHODOLOGY.md",
+ "limitations": [
+  "The benchmark covers 137 calculators, not all of them.",
+  "Time from start to end of the calculator page's program, in microseconds. It includes loading shared code, and leaves out the search, the network and the comparison. It is not the time of the mathematics alone.",
+  "Times from another computer or another profile cannot be compared with these."
+ ]
+}
