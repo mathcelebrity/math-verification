@@ -1,132 +1,132 @@
 {
- "benchmark_run_id": "062bbfbb-77f6-45bd-85ff-a6af6e3384b1",
+ "benchmark_run_id": "48e056e8-19cf-4529-9d06-70e308601841",
  "unit": "microseconds",
  "by_subject": {
   "calculus": {
    "subject": "Calculus",
    "cases": 1,
-   "p50": 25059,
-   "p95": 25059
+   "p50": 24178,
+   "p95": 24178
   },
-  "physics": {
-   "subject": "Physics",
-   "cases": 3,
-   "p50": 23906,
-   "p95": 24024
-  },
-  "misc": {
-   "subject": "Miscellaneous",
-   "cases": 1,
-   "p50": 23634,
-   "p95": 23634
-  },
-  "precalculus": {
-   "subject": "Pre-calculus",
-   "cases": 5,
-   "p50": 23162,
-   "p95": 24042
-  },
-  "stats": {
-   "subject": "Statistics",
-   "cases": 10,
-   "p50": 23069,
-   "p95": 79290
-  },
-  "geometry": {
-   "subject": "Geometry",
-   "cases": 17,
-   "p50": 22838,
-   "p95": 24944
-  },
-  "discrete": {
-   "subject": "Discrete math",
-   "cases": 11,
-   "p50": 22456,
-   "p95": 25020
-  },
-  "algebra": {
-   "subject": "Algebra",
-   "cases": 14,
-   "p50": 22400,
-   "p95": 33262
-  },
-  "settheory": {
-   "subject": "Set theory",
-   "cases": 2,
-   "p50": 22353,
-   "p95": 23610
-  },
-  "basic": {
-   "subject": "Basic math",
-   "cases": 18,
-   "p50": 22350,
-   "p95": 25274
-  },
-  "prealgebra": {
-   "subject": "Pre-algebra",
-   "cases": 16,
-   "p50": 22256,
-   "p95": 24661
-  },
-  "convert": {
-   "subject": "Conversions",
-   "cases": 9,
-   "p50": 22194,
-   "p95": 27478
-  },
-  "trig": {
-   "subject": "Trigonometry",
-   "cases": 5,
-   "p50": 22154,
-   "p95": 23314
-  },
-  "other": {
-   "subject": "Other",
-   "cases": 8,
-   "p50": 22112,
-   "p95": 24369
+  "wordprob": {
+   "subject": "Word problems",
+   "cases": 7,
+   "p50": 23676,
+   "p95": 27938
   },
   "gaming": {
    "subject": "Gaming",
    "cases": 2,
-   "p50": 21823,
-   "p95": 23358
+   "p50": 23250,
+   "p95": 24678
+  },
+  "misc": {
+   "subject": "Miscellaneous",
+   "cases": 1,
+   "p50": 23192,
+   "p95": 23192
+  },
+  "trig": {
+   "subject": "Trigonometry",
+   "cases": 5,
+   "p50": 23030,
+   "p95": 26110
+  },
+  "discrete": {
+   "subject": "Discrete math",
+   "cases": 11,
+   "p50": 22976,
+   "p95": 25080
+  },
+  "biology": {
+   "subject": "Biology",
+   "cases": 1,
+   "p50": 22964,
+   "p95": 22964
+  },
+  "precalculus": {
+   "subject": "Pre-calculus",
+   "cases": 5,
+   "p50": 22920,
+   "p95": 23824
+  },
+  "stats": {
+   "subject": "Statistics",
+   "cases": 10,
+   "p50": 22875,
+   "p95": 64760
   },
   "linear": {
    "subject": "Linear algebra",
    "cases": 2,
-   "p50": 21770,
+   "p50": 22820,
+   "p95": 32522
+  },
+  "other": {
+   "subject": "Other",
+   "cases": 8,
+   "p50": 22736,
+   "p95": 26117
+  },
+  "geometry": {
+   "subject": "Geometry",
+   "cases": 17,
+   "p50": 22734,
+   "p95": 24472
+  },
+  "convert": {
+   "subject": "Conversions",
+   "cases": 9,
+   "p50": 22716,
+   "p95": 25167
+  },
+  "econ": {
+   "subject": "Economics",
+   "cases": 1,
+   "p50": 22606,
+   "p95": 22606
+  },
+  "basic": {
+   "subject": "Basic math",
+   "cases": 18,
+   "p50": 22596,
    "p95": 29510
   },
   "finance": {
    "subject": "Finance",
    "cases": 3,
-   "p50": 21756,
-   "p95": 21830
+   "p50": 22506,
+   "p95": 22963
   },
-  "wordprob": {
-   "subject": "Word problems",
-   "cases": 7,
-   "p50": 21702,
-   "p95": 23830
+  "algebra": {
+   "subject": "Algebra",
+   "cases": 14,
+   "p50": 22381,
+   "p95": 34464
   },
-  "econ": {
-   "subject": "Economics",
-   "cases": 1,
-   "p50": 21601,
-   "p95": 21601
+  "prealgebra": {
+   "subject": "Pre-algebra",
+   "cases": 16,
+   "p50": 22298,
+   "p95": 25079
   },
   "chemistry": {
    "subject": "Chemistry",
    "cases": 1,
-   "p50": 21448,
-   "p95": 21448
+   "p50": 22042,
+   "p95": 22042
   },
-  "biology": {
-   "subject": "Biology",
-   "cases": 1,
-   "p50": 21266,
-   "p95": 21266
+  "physics": {
+   "subject": "Physics",
+   "cases": 3,
+   "p50": 21250,
+   "p95": 22686
+  },
+  "settheory": {
+   "subject": "Set theory",
+   "cases": 2,
+   "p50": 20606,
+   "p95": 21810
   }
  }
 }
